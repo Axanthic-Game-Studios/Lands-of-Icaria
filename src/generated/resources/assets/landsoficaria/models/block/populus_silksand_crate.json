@@ -1,0 +1,10 @@
+{
+  "parent": "landsoficaria:block/template_silksand_crate",
+  "textures": {
+    "log": "landsoficaria:block/populus_log",
+    "particle": "landsoficaria:block/populus_planks",
+    "planks": "landsoficaria:block/populus_planks",
+    "silksand": "landsoficaria:block/silksand",
+    "stripped_log": "landsoficaria:block/stripped_populus_log"
+  }
+}

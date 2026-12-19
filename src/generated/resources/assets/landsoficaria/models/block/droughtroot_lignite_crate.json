@@ -1,0 +1,10 @@
+{
+  "parent": "landsoficaria:block/template_lignite_crate",
+  "textures": {
+    "lignite_block": "landsoficaria:block/lignite_block",
+    "log": "landsoficaria:block/droughtroot_log",
+    "particle": "landsoficaria:block/droughtroot_planks",
+    "planks": "landsoficaria:block/droughtroot_planks",
+    "stripped_log": "landsoficaria:block/stripped_droughtroot_log"
+  }
+}

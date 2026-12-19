@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 3
+          },
+          "name": "landsoficaria:vine_reed"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "landsoficaria:crates/vine_reed_crate"
+}

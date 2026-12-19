@@ -498,6 +498,8 @@ public class IcariaBlockItemIds {
 	public static final BlockItemId TAPPED_CYPRESS_BARREL = IcariaBlockItemIds.create("tapped_cypress_barrel");
 	public static final BlockItemId TRIPLE_CYPRESS_BARREL_RACK = IcariaBlockItemIds.create("triple_cypress_barrel_rack");
 	public static final BlockItemId CYPRESS_BATHTUB = IcariaBlockItemIds.create("cypress_bathtub");
+	public static final BlockItemId CYPRESS_CRATE = IcariaBlockItemIds.create("cypress_crate");
+	public static final BlockItemId ANGLED_CYPRESS_CRATE = IcariaBlockItemIds.create("angled_cypress_crate");
 	public static final BlockItemId CYPRESS_TROUGH = IcariaBlockItemIds.create("cypress_trough");
 	public static final BlockItemId CYPRESS_STOOL = IcariaBlockItemIds.create("cypress_stool");
 	public static final BlockItemId CYPRESS_CHOPPING_BLOCK = IcariaBlockItemIds.create("cypress_chopping_block");
@@ -562,6 +564,8 @@ public class IcariaBlockItemIds {
 	public static final BlockItemId TAPPED_DROUGHTROOT_BARREL = IcariaBlockItemIds.create("tapped_droughtroot_barrel");
 	public static final BlockItemId TRIPLE_DROUGHTROOT_BARREL_RACK = IcariaBlockItemIds.create("triple_droughtroot_barrel_rack");
 	public static final BlockItemId DROUGHTROOT_BATHTUB = IcariaBlockItemIds.create("droughtroot_bathtub");
+	public static final BlockItemId DROUGHTROOT_CRATE = IcariaBlockItemIds.create("droughtroot_crate");
+	public static final BlockItemId ANGLED_DROUGHTROOT_CRATE = IcariaBlockItemIds.create("angled_droughtroot_crate");
 	public static final BlockItemId DROUGHTROOT_TROUGH = IcariaBlockItemIds.create("droughtroot_trough");
 	public static final BlockItemId DROUGHTROOT_STOOL = IcariaBlockItemIds.create("droughtroot_stool");
 	public static final BlockItemId DROUGHTROOT_CHOPPING_BLOCK = IcariaBlockItemIds.create("droughtroot_chopping_block");
@@ -626,6 +630,8 @@ public class IcariaBlockItemIds {
 	public static final BlockItemId TAPPED_FIR_BARREL = IcariaBlockItemIds.create("tapped_fir_barrel");
 	public static final BlockItemId TRIPLE_FIR_BARREL_RACK = IcariaBlockItemIds.create("triple_fir_barrel_rack");
 	public static final BlockItemId FIR_BATHTUB = IcariaBlockItemIds.create("fir_bathtub");
+	public static final BlockItemId FIR_CRATE = IcariaBlockItemIds.create("fir_crate");
+	public static final BlockItemId ANGLED_FIR_CRATE = IcariaBlockItemIds.create("angled_fir_crate");
 	public static final BlockItemId FIR_TROUGH = IcariaBlockItemIds.create("fir_trough");
 	public static final BlockItemId FIR_STOOL = IcariaBlockItemIds.create("fir_stool");
 	public static final BlockItemId FIR_CHOPPING_BLOCK = IcariaBlockItemIds.create("fir_chopping_block");
@@ -690,6 +696,8 @@ public class IcariaBlockItemIds {
 	public static final BlockItemId TAPPED_LAUREL_BARREL = IcariaBlockItemIds.create("tapped_laurel_barrel");
 	public static final BlockItemId TRIPLE_LAUREL_BARREL_RACK = IcariaBlockItemIds.create("triple_laurel_barrel_rack");
 	public static final BlockItemId LAUREL_BATHTUB = IcariaBlockItemIds.create("laurel_bathtub");
+	public static final BlockItemId LAUREL_CRATE = IcariaBlockItemIds.create("laurel_crate");
+	public static final BlockItemId ANGLED_LAUREL_CRATE = IcariaBlockItemIds.create("angled_laurel_crate");
 	public static final BlockItemId LAUREL_TROUGH = IcariaBlockItemIds.create("laurel_trough");
 	public static final BlockItemId LAUREL_STOOL = IcariaBlockItemIds.create("laurel_stool");
 	public static final BlockItemId LAUREL_CHOPPING_BLOCK = IcariaBlockItemIds.create("laurel_chopping_block");
@@ -754,6 +762,8 @@ public class IcariaBlockItemIds {
 	public static final BlockItemId TAPPED_OLIVE_BARREL = IcariaBlockItemIds.create("tapped_olive_barrel");
 	public static final BlockItemId TRIPLE_OLIVE_BARREL_RACK = IcariaBlockItemIds.create("triple_olive_barrel_rack");
 	public static final BlockItemId OLIVE_BATHTUB = IcariaBlockItemIds.create("olive_bathtub");
+	public static final BlockItemId OLIVE_CRATE = IcariaBlockItemIds.create("olive_crate");
+	public static final BlockItemId ANGLED_OLIVE_CRATE = IcariaBlockItemIds.create("angled_olive_crate");
 	public static final BlockItemId OLIVE_TROUGH = IcariaBlockItemIds.create("olive_trough");
 	public static final BlockItemId OLIVE_STOOL = IcariaBlockItemIds.create("olive_stool");
 	public static final BlockItemId OLIVE_CHOPPING_BLOCK = IcariaBlockItemIds.create("olive_chopping_block");
@@ -818,6 +828,8 @@ public class IcariaBlockItemIds {
 	public static final BlockItemId TAPPED_PLANE_BARREL = IcariaBlockItemIds.create("tapped_plane_barrel");
 	public static final BlockItemId TRIPLE_PLANE_BARREL_RACK = IcariaBlockItemIds.create("triple_plane_barrel_rack");
 	public static final BlockItemId PLANE_BATHTUB = IcariaBlockItemIds.create("plane_bathtub");
+	public static final BlockItemId PLANE_CRATE = IcariaBlockItemIds.create("plane_crate");
+	public static final BlockItemId ANGLED_PLANE_CRATE = IcariaBlockItemIds.create("angled_plane_crate");
 	public static final BlockItemId PLANE_TROUGH = IcariaBlockItemIds.create("plane_trough");
 	public static final BlockItemId PLANE_STOOL = IcariaBlockItemIds.create("plane_stool");
 	public static final BlockItemId PLANE_CHOPPING_BLOCK = IcariaBlockItemIds.create("plane_chopping_block");
@@ -882,6 +894,8 @@ public class IcariaBlockItemIds {
 	public static final BlockItemId TAPPED_POPULUS_BARREL = IcariaBlockItemIds.create("tapped_populus_barrel");
 	public static final BlockItemId TRIPLE_POPULUS_BARREL_RACK = IcariaBlockItemIds.create("triple_populus_barrel_rack");
 	public static final BlockItemId POPULUS_BATHTUB = IcariaBlockItemIds.create("populus_bathtub");
+	public static final BlockItemId POPULUS_CRATE = IcariaBlockItemIds.create("populus_crate");
+	public static final BlockItemId ANGLED_POPULUS_CRATE = IcariaBlockItemIds.create("angled_populus_crate");
 	public static final BlockItemId POPULUS_TROUGH = IcariaBlockItemIds.create("populus_trough");
 	public static final BlockItemId POPULUS_STOOL = IcariaBlockItemIds.create("populus_stool");
 	public static final BlockItemId POPULUS_CHOPPING_BLOCK = IcariaBlockItemIds.create("populus_chopping_block");

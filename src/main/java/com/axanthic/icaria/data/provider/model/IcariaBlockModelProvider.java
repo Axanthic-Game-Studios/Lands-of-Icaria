@@ -26,6 +26,7 @@ public class IcariaBlockModelProvider {
 
 	public static void provider(BlockModelGenerators pBlockModelGenerators) {
 		IcariaBlockModelProvider.amphora(pBlockModelGenerators);
+		IcariaBlockModelProvider.angledCrate(pBlockModelGenerators);
 		IcariaBlockModelProvider.anthraciteTorch(pBlockModelGenerators);
 		IcariaBlockModelProvider.anthraciteWallTorch(pBlockModelGenerators);
 		IcariaBlockModelProvider.axis(pBlockModelGenerators);
@@ -62,6 +63,7 @@ public class IcariaBlockModelProvider {
 		IcariaBlockModelProvider.cookieJar(pBlockModelGenerators);
 		IcariaBlockModelProvider.countertop(pBlockModelGenerators);
 		IcariaBlockModelProvider.craftingTable(pBlockModelGenerators);
+		IcariaBlockModelProvider.crate(pBlockModelGenerators);
 		IcariaBlockModelProvider.cross(pBlockModelGenerators);
 		IcariaBlockModelProvider.cupboard(pBlockModelGenerators);
 		IcariaBlockModelProvider.cuttingBoard(pBlockModelGenerators);
@@ -206,6 +208,7 @@ public class IcariaBlockModelProvider {
 
 	public static void template(BlockModelGenerators pBlockModelGenerators) {
 		IcariaBlockModelProvider.amphoraModel(pBlockModelGenerators);
+		IcariaBlockModelProvider.angledCrateModel(pBlockModelGenerators);
 		IcariaBlockModelProvider.anthraciteTorchModel(pBlockModelGenerators);
 		IcariaBlockModelProvider.anthraciteWallTorchModel(pBlockModelGenerators);
 		IcariaBlockModelProvider.barrelModel(pBlockModelGenerators);
@@ -239,6 +242,7 @@ public class IcariaBlockModelProvider {
 		IcariaBlockModelProvider.cobwebModel(pBlockModelGenerators);
 		IcariaBlockModelProvider.cookieJarModel(pBlockModelGenerators);
 		IcariaBlockModelProvider.countertopModel(pBlockModelGenerators);
+		IcariaBlockModelProvider.crateModel(pBlockModelGenerators);
 		IcariaBlockModelProvider.cupboardModel(pBlockModelGenerators);
 		IcariaBlockModelProvider.cuttingBoardModel(pBlockModelGenerators);
 		IcariaBlockModelProvider.dathullaModel(pBlockModelGenerators);
@@ -355,6 +359,16 @@ public class IcariaBlockModelProvider {
 
 	public static void amphora(BlockModelGenerators pBlockModelGenerators) {
 		IcariaBlockModelProvider.amphora(IcariaBlocks.AMPHORA.get(), pBlockModelGenerators);
+	}
+
+	public static void angledCrate(BlockModelGenerators pBlockModelGenerators) {
+		IcariaBlockModelProvider.angledCrate(IcariaBlocks.ANGLED_CYPRESS_CRATE.get(), IcariaBlocks.CYPRESS_LOG.get(), IcariaBlocks.CYPRESS_PLANKS.get(), IcariaBlocks.STRIPPED_CYPRESS_LOG.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.angledCrate(IcariaBlocks.ANGLED_DROUGHTROOT_CRATE.get(), IcariaBlocks.DROUGHTROOT_LOG.get(), IcariaBlocks.DROUGHTROOT_PLANKS.get(), IcariaBlocks.STRIPPED_DROUGHTROOT_LOG.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.angledCrate(IcariaBlocks.ANGLED_FIR_CRATE.get(), IcariaBlocks.FIR_LOG.get(), IcariaBlocks.FIR_PLANKS.get(), IcariaBlocks.STRIPPED_FIR_LOG.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.angledCrate(IcariaBlocks.ANGLED_LAUREL_CRATE.get(), IcariaBlocks.LAUREL_LOG.get(), IcariaBlocks.LAUREL_PLANKS.get(), IcariaBlocks.STRIPPED_LAUREL_LOG.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.angledCrate(IcariaBlocks.ANGLED_OLIVE_CRATE.get(), IcariaBlocks.OLIVE_LOG.get(), IcariaBlocks.OLIVE_PLANKS.get(), IcariaBlocks.STRIPPED_OLIVE_LOG.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.angledCrate(IcariaBlocks.ANGLED_PLANE_CRATE.get(), IcariaBlocks.PLANE_LOG.get(), IcariaBlocks.PLANE_PLANKS.get(), IcariaBlocks.STRIPPED_PLANE_LOG.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.angledCrate(IcariaBlocks.ANGLED_POPULUS_CRATE.get(), IcariaBlocks.POPULUS_LOG.get(), IcariaBlocks.POPULUS_PLANKS.get(), IcariaBlocks.STRIPPED_POPULUS_LOG.get(), pBlockModelGenerators);
 	}
 
 	public static void anthraciteTorch(BlockModelGenerators pBlockModelGenerators) {
@@ -727,6 +741,16 @@ public class IcariaBlockModelProvider {
 		IcariaBlockModelProvider.craftingTable(IcariaBlocks.OLIVE_CRAFTING_TABLE.get(), pBlockModelGenerators);
 		IcariaBlockModelProvider.craftingTable(IcariaBlocks.PLANE_CRAFTING_TABLE.get(), pBlockModelGenerators);
 		IcariaBlockModelProvider.craftingTable(IcariaBlocks.POPULUS_CRAFTING_TABLE.get(), pBlockModelGenerators);
+	}
+
+	public static void crate(BlockModelGenerators pBlockModelGenerators) {
+		IcariaBlockModelProvider.crate(IcariaBlocks.CYPRESS_CRATE.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.crate(IcariaBlocks.DROUGHTROOT_CRATE.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.crate(IcariaBlocks.FIR_CRATE.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.crate(IcariaBlocks.LAUREL_CRATE.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.crate(IcariaBlocks.OLIVE_CRATE.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.crate(IcariaBlocks.PLANE_CRATE.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.crate(IcariaBlocks.POPULUS_CRATE.get(), pBlockModelGenerators);
 	}
 
 	public static void cross(BlockModelGenerators pBlockModelGenerators) {
@@ -1871,6 +1895,15 @@ public class IcariaBlockModelProvider {
 				.putForced(IcariaTextureSlots.ORANGE_STORAGE_VASE_LITE, new Material(IcariaModelProvider.blockFile(IcariaIds.ID, "orange_storage_vase_lite")))
 				.putForced(IcariaTextureSlots.RED_STORAGE_VASE, new Material(IcariaModelProvider.blockFile(IcariaIds.ID, "red_storage_vase")))
 				.putForced(IcariaTextureSlots.PARTICLE, new Material(IcariaModelProvider.blockFile(IcariaIds.ID, "light_gray_storage_vase_lite"))), pBlockModelGenerators.modelOutput);
+	}
+
+	public static void angledCrate(Block pName, Block pLog, Block pPlanks, Block pStripped, BlockModelGenerators pBlockModelGenerators) {
+		ExtendedModelTemplateBuilder.builder().parent(IcariaModelProvider.blockFile(IcariaIds.ID, "template_angled_crate")).build()
+			.create(IcariaModelProvider.blockFile(pName), new TextureMapping()
+				.putForced(IcariaTextureSlots.LOG, new Material(IcariaModelProvider.blockFile(pLog)))
+				.putForced(IcariaTextureSlots.PLANKS, new Material(IcariaModelProvider.blockFile(pPlanks)))
+				.putForced(IcariaTextureSlots.STRIPPED_LOG, new Material(IcariaModelProvider.blockFile(pStripped)))
+				.putForced(IcariaTextureSlots.PARTICLE, new Material(IcariaModelProvider.blockFile(pPlanks))), pBlockModelGenerators.modelOutput);
 	}
 
 	public static void anthraciteTorch(Block pBlock, BlockModelGenerators pBlockModelGenerators) {
@@ -3817,6 +3850,107 @@ public class IcariaBlockModelProvider {
 				.putForced(IcariaTextureSlots.UP, new Material(IcariaModelProvider.blockFile(pBlock, "top")))
 				.putForced(IcariaTextureSlots.DOWN, new Material(IcariaModelProvider.blockFile(pBlock, "crafting_table", "planks")))
 				.putForced(IcariaTextureSlots.PARTICLE, new Material(IcariaModelProvider.blockFile(pBlock, "front"))), pBlockModelGenerators.modelOutput);
+	}
+
+	public static void crate(Block pBlock, BlockModelGenerators pBlockModelGenerators) {
+		ExtendedModelTemplateBuilder.builder().parent(IcariaModelProvider.blockFile(IcariaIds.ID, "template_anthracite_crate")).build()
+			.create(IcariaModelProvider.blockFile(pBlock, "crate", "anthracite_crate"), new TextureMapping()
+				.putForced(IcariaTextureSlots.ANTHRACITE_BLOCK, new Material(IcariaModelProvider.blockFile(IcariaIds.ID, "anthracite_block")))
+				.putForced(IcariaTextureSlots.LOG, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PLANKS, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks")))
+				.putForced(IcariaTextureSlots.STRIPPED_LOG, new Material(IcariaModelProvider.blockFile("stripped", pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PARTICLE, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks"))), pBlockModelGenerators.modelOutput);
+		ExtendedModelTemplateBuilder.builder().parent(IcariaModelProvider.blockFile(IcariaIds.ID, "template_empty_crate")).build()
+			.create(IcariaModelProvider.blockFile(pBlock, "empty"), new TextureMapping()
+				.putForced(IcariaTextureSlots.LOG, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PLANKS, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks")))
+				.putForced(IcariaTextureSlots.STRIPPED_LOG, new Material(IcariaModelProvider.blockFile("stripped", pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PARTICLE, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks"))), pBlockModelGenerators.modelOutput);
+		ExtendedModelTemplateBuilder.builder().parent(IcariaModelProvider.blockFile(IcariaIds.ID, "template_fruit_crate")).build()
+			.create(IcariaModelProvider.blockFile(pBlock, "crate", "fruit_crate"), new TextureMapping()
+				.putForced(IcariaTextureSlots.CRATE_FOOD, new Material(IcariaModelProvider.blockFile(IcariaIds.ID, "crate_food")))
+				.putForced(IcariaTextureSlots.LOG, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PLANKS, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks")))
+				.putForced(IcariaTextureSlots.STRIPPED_LOG, new Material(IcariaModelProvider.blockFile("stripped", pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PARTICLE, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks"))), pBlockModelGenerators.modelOutput);
+		ExtendedModelTemplateBuilder.builder().parent(IcariaModelProvider.blockFile(IcariaIds.ID, "template_grainel_crate")).build()
+			.create(IcariaModelProvider.blockFile(pBlock, "crate", "grainel_crate"), new TextureMapping()
+				.putForced(IcariaTextureSlots.GRAINEL, new Material(IcariaModelProvider.blockFile(IcariaIds.ID, "grainel")))
+				.putForced(IcariaTextureSlots.LOG, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PLANKS, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks")))
+				.putForced(IcariaTextureSlots.STRIPPED_LOG, new Material(IcariaModelProvider.blockFile("stripped", pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PARTICLE, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks"))), pBlockModelGenerators.modelOutput);
+		ExtendedModelTemplateBuilder.builder().parent(IcariaModelProvider.blockFile(IcariaIds.ID, "template_lignite_crate")).build()
+			.create(IcariaModelProvider.blockFile(pBlock, "crate", "lignite_crate"), new TextureMapping()
+				.putForced(IcariaTextureSlots.LIGNITE_BLOCK, new Material(IcariaModelProvider.blockFile(IcariaIds.ID, "lignite_block")))
+				.putForced(IcariaTextureSlots.LOG, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PLANKS, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks")))
+				.putForced(IcariaTextureSlots.STRIPPED_LOG, new Material(IcariaModelProvider.blockFile("stripped", pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PARTICLE, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks"))), pBlockModelGenerators.modelOutput);
+		ExtendedModelTemplateBuilder.builder().parent(IcariaModelProvider.blockFile(IcariaIds.ID, "template_loam_crate")).build()
+			.create(IcariaModelProvider.blockFile(pBlock, "crate", "loam_crate"), new TextureMapping()
+				.putForced(IcariaTextureSlots.LOAM, new Material(IcariaModelProvider.blockFile(IcariaIds.ID, "loam")))
+				.putForced(IcariaTextureSlots.LOG, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PLANKS, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks")))
+				.putForced(IcariaTextureSlots.STRIPPED_LOG, new Material(IcariaModelProvider.blockFile("stripped", pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PARTICLE, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks"))), pBlockModelGenerators.modelOutput);
+		ExtendedModelTemplateBuilder.builder().parent(IcariaModelProvider.blockFile(IcariaIds.ID, "template_nether_wart_crate")).build()
+			.create(IcariaModelProvider.blockFile(pBlock, "crate", "nether_wart_crate"), new TextureMapping()
+				.putForced(IcariaTextureSlots.CRATE_FOOD, new Material(IcariaModelProvider.blockFile(IcariaIds.ID, "crate_food")))
+				.putForced(IcariaTextureSlots.LOG, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PLANKS, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks")))
+				.putForced(IcariaTextureSlots.STRIPPED_LOG, new Material(IcariaModelProvider.blockFile("stripped", pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PARTICLE, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks"))), pBlockModelGenerators.modelOutput);
+		ExtendedModelTemplateBuilder.builder().parent(IcariaModelProvider.blockFile(IcariaIds.ID, "template_orichalcum_crate")).build()
+			.create(IcariaModelProvider.blockFile(pBlock, "crate", "orichalcum_crate"), new TextureMapping()
+				.putForced(IcariaTextureSlots.LOG, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.ORICHALCUM_BLOCK, new Material(IcariaModelProvider.blockFile(IcariaIds.ID, "orichalcum_block")))
+				.putForced(IcariaTextureSlots.PLANKS, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks")))
+				.putForced(IcariaTextureSlots.STRIPPED_LOG, new Material(IcariaModelProvider.blockFile("stripped", pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PARTICLE, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks"))), pBlockModelGenerators.modelOutput);
+		ExtendedModelTemplateBuilder.builder().parent(IcariaModelProvider.blockFile(IcariaIds.ID, "template_rot_crate")).build()
+			.create(IcariaModelProvider.blockFile(pBlock, "crate", "rot_crate"), new TextureMapping()
+				.putForced(IcariaTextureSlots.CRATE_ROT, new Material(IcariaModelProvider.blockFile(IcariaIds.ID, "crate_rot")))
+				.putForced(IcariaTextureSlots.LOG, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PLANKS, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks")))
+				.putForced(IcariaTextureSlots.STRIPPED_LOG, new Material(IcariaModelProvider.blockFile("stripped", pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PARTICLE, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks"))), pBlockModelGenerators.modelOutput);
+		ExtendedModelTemplateBuilder.builder().parent(IcariaModelProvider.blockFile(IcariaIds.ID, "template_rotten_fruit_crate")).build()
+			.create(IcariaModelProvider.blockFile(pBlock, "crate", "rotten_fruit_crate"), new TextureMapping()
+				.putForced(IcariaTextureSlots.CRATE_ROT, new Material(IcariaModelProvider.blockFile(IcariaIds.ID, "crate_rot")))
+				.putForced(IcariaTextureSlots.LOG, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PLANKS, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks")))
+				.putForced(IcariaTextureSlots.STRIPPED_LOG, new Material(IcariaModelProvider.blockFile("stripped", pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PARTICLE, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks"))), pBlockModelGenerators.modelOutput);
+		ExtendedModelTemplateBuilder.builder().parent(IcariaModelProvider.blockFile(IcariaIds.ID, "template_silksand_crate")).build()
+			.create(IcariaModelProvider.blockFile(pBlock, "crate", "silksand_crate"), new TextureMapping()
+				.putForced(IcariaTextureSlots.SILKSAND, new Material(IcariaModelProvider.blockFile(IcariaIds.ID, "silksand")))
+				.putForced(IcariaTextureSlots.LOG, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PLANKS, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks")))
+				.putForced(IcariaTextureSlots.STRIPPED_LOG, new Material(IcariaModelProvider.blockFile("stripped", pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PARTICLE, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks"))), pBlockModelGenerators.modelOutput);
+		ExtendedModelTemplateBuilder.builder().parent(IcariaModelProvider.blockFile(IcariaIds.ID, "template_spelt_crate")).build()
+			.create(IcariaModelProvider.blockFile(pBlock, "crate", "spelt_crate"), new TextureMapping()
+				.putForced(IcariaTextureSlots.LOG, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PLANKS, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks")))
+				.putForced(IcariaTextureSlots.SPELT_BLOCK_TOP, new Material(IcariaModelProvider.blockFile(IcariaIds.ID, "spelt_block_top")))
+				.putForced(IcariaTextureSlots.SPELT_SEEDS_8, new Material(IcariaModelProvider.blockFile(IcariaIds.ID, "spelt_seeds_8")))
+				.putForced(IcariaTextureSlots.STRIPPED_LOG, new Material(IcariaModelProvider.blockFile("stripped", pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PARTICLE, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks"))), pBlockModelGenerators.modelOutput);
+		ExtendedModelTemplateBuilder.builder().parent(IcariaModelProvider.blockFile(IcariaIds.ID, "template_vegetable_crate")).build()
+			.create(IcariaModelProvider.blockFile(pBlock, "crate", "vegetable_crate"), new TextureMapping()
+				.putForced(IcariaTextureSlots.CRATE_FOOD, new Material(IcariaModelProvider.blockFile(IcariaIds.ID, "crate_food")))
+				.putForced(IcariaTextureSlots.LOG, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PLANKS, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks")))
+				.putForced(IcariaTextureSlots.STRIPPED_LOG, new Material(IcariaModelProvider.blockFile("stripped", pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PARTICLE, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks"))), pBlockModelGenerators.modelOutput);
+		ExtendedModelTemplateBuilder.builder().parent(IcariaModelProvider.blockFile(IcariaIds.ID, "template_vine_reed_crate")).build()
+			.create(IcariaModelProvider.blockFile(pBlock, "crate", "vine_reed_crate"), new TextureMapping()
+				.putForced(IcariaTextureSlots.LOG, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.PLANKS, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks")))
+				.putForced(IcariaTextureSlots.STRIPPED_LOG, new Material(IcariaModelProvider.blockFile("stripped", pBlock, "crate", "log")))
+				.putForced(IcariaTextureSlots.VINE_REED_BLOCK, new Material(IcariaModelProvider.blockFile(IcariaIds.ID, "vine_reed_block")))
+				.putForced(IcariaTextureSlots.PARTICLE, new Material(IcariaModelProvider.blockFile(pBlock, "crate", "planks"))), pBlockModelGenerators.modelOutput);
 	}
 
 	public static void cross(Block pBlock, BlockModelGenerators pBlockModelGenerators) {
@@ -6673,6 +6807,10 @@ public class IcariaBlockModelProvider {
 		AmphoraModel.tripleAmphora().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_amphora_triple"), new TextureMapping(), pBlockModelGenerators.modelOutput);
 	}
 
+	public static void angledCrateModel(BlockModelGenerators pBlockModelGenerators) {
+		AngledCrateModel.template().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_angled_crate"), new TextureMapping(), pBlockModelGenerators.modelOutput);
+	}
+
 	public static void anthraciteTorchModel(BlockModelGenerators pBlockModelGenerators) {
 		AnthraciteTorchModel.template().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_anthracite_torch"), new TextureMapping(), pBlockModelGenerators.modelOutput);
 	}
@@ -6840,6 +6978,23 @@ public class IcariaBlockModelProvider {
 		CountertopModel.template2().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_countertop_2"), new TextureMapping(), pBlockModelGenerator.modelOutput);
 		CountertopModel.template3().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_countertop_3"), new TextureMapping(), pBlockModelGenerator.modelOutput);
 		CountertopModel.template4().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_countertop_4"), new TextureMapping(), pBlockModelGenerator.modelOutput);
+	}
+
+	public static void crateModel(BlockModelGenerators pBlockModelGenerators) {
+		CrateModel.anthraciteCrate().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_anthracite_crate"), new TextureMapping(), pBlockModelGenerators.modelOutput);
+		CrateModel.emptyCrate().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_empty_crate"), new TextureMapping(), pBlockModelGenerators.modelOutput);
+		CrateModel.fruitCrate().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_fruit_crate"), new TextureMapping(), pBlockModelGenerators.modelOutput);
+		CrateModel.grainelCrate().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_grainel_crate"), new TextureMapping(), pBlockModelGenerators.modelOutput);
+		CrateModel.ligniteCrate().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_lignite_crate"), new TextureMapping(), pBlockModelGenerators.modelOutput);
+		CrateModel.loamCrate().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_loam_crate"), new TextureMapping(), pBlockModelGenerators.modelOutput);
+		CrateModel.netherWartCrate().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_nether_wart_crate"), new TextureMapping(), pBlockModelGenerators.modelOutput);
+		CrateModel.orichalcumCrate().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_orichalcum_crate"), new TextureMapping(), pBlockModelGenerators.modelOutput);
+		CrateModel.rotCrate().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_rot_crate"), new TextureMapping(), pBlockModelGenerators.modelOutput);
+		CrateModel.rottenFruitCrate().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_rotten_fruit_crate"), new TextureMapping(), pBlockModelGenerators.modelOutput);
+		CrateModel.silksandCrate().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_silksand_crate"), new TextureMapping(), pBlockModelGenerators.modelOutput);
+		CrateModel.speltCrate().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_spelt_crate"), new TextureMapping(), pBlockModelGenerators.modelOutput);
+		CrateModel.vegetableCrate().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_vegetable_crate"), new TextureMapping(), pBlockModelGenerators.modelOutput);
+		CrateModel.vineReedCrate().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_vine_reed_crate"), new TextureMapping(), pBlockModelGenerators.modelOutput);
 	}
 
 	public static void cupboardModel(BlockModelGenerators pBlockModelGenerator) {

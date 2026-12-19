@@ -484,6 +484,8 @@ public class IcariaItemStateProvider {
 		IcariaItemStateProvider.parent(IcariaItems.TAPPED_CYPRESS_BARREL.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.TRIPLE_CYPRESS_BARREL_RACK.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.CYPRESS_BATHTUB.get(), pItemModelGenerators);
+		IcariaItemStateProvider.parent(IcariaItems.CYPRESS_CRATE.get(), pItemModelGenerators);
+		IcariaItemStateProvider.parent(IcariaItems.ANGLED_CYPRESS_CRATE.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.CYPRESS_TROUGH.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.CYPRESS_STOOL.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.CYPRESS_CHOPPING_BLOCK.get(), pItemModelGenerators);
@@ -546,6 +548,8 @@ public class IcariaItemStateProvider {
 		IcariaItemStateProvider.parent(IcariaItems.TAPPED_DROUGHTROOT_BARREL.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.TRIPLE_DROUGHTROOT_BARREL_RACK.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.DROUGHTROOT_BATHTUB.get(), pItemModelGenerators);
+		IcariaItemStateProvider.parent(IcariaItems.DROUGHTROOT_CRATE.get(), pItemModelGenerators);
+		IcariaItemStateProvider.parent(IcariaItems.ANGLED_DROUGHTROOT_CRATE.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.DROUGHTROOT_TROUGH.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.DROUGHTROOT_STOOL.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.DROUGHTROOT_CHOPPING_BLOCK.get(), pItemModelGenerators);
@@ -608,6 +612,8 @@ public class IcariaItemStateProvider {
 		IcariaItemStateProvider.parent(IcariaItems.TAPPED_FIR_BARREL.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.TRIPLE_FIR_BARREL_RACK.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.FIR_BATHTUB.get(), pItemModelGenerators);
+		IcariaItemStateProvider.parent(IcariaItems.FIR_CRATE.get(), pItemModelGenerators);
+		IcariaItemStateProvider.parent(IcariaItems.ANGLED_FIR_CRATE.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.FIR_TROUGH.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.FIR_STOOL.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.FIR_CHOPPING_BLOCK.get(), pItemModelGenerators);
@@ -670,6 +676,8 @@ public class IcariaItemStateProvider {
 		IcariaItemStateProvider.parent(IcariaItems.TAPPED_LAUREL_BARREL.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.TRIPLE_LAUREL_BARREL_RACK.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.LAUREL_BATHTUB.get(), pItemModelGenerators);
+		IcariaItemStateProvider.parent(IcariaItems.LAUREL_CRATE.get(), pItemModelGenerators);
+		IcariaItemStateProvider.parent(IcariaItems.ANGLED_LAUREL_CRATE.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.LAUREL_TROUGH.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.LAUREL_STOOL.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.LAUREL_CHOPPING_BLOCK.get(), pItemModelGenerators);
@@ -732,6 +740,8 @@ public class IcariaItemStateProvider {
 		IcariaItemStateProvider.parent(IcariaItems.TAPPED_OLIVE_BARREL.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.TRIPLE_OLIVE_BARREL_RACK.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.OLIVE_BATHTUB.get(), pItemModelGenerators);
+		IcariaItemStateProvider.parent(IcariaItems.OLIVE_CRATE.get(), pItemModelGenerators);
+		IcariaItemStateProvider.parent(IcariaItems.ANGLED_OLIVE_CRATE.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.OLIVE_TROUGH.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.OLIVE_STOOL.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.OLIVE_CHOPPING_BLOCK.get(), pItemModelGenerators);
@@ -794,6 +804,8 @@ public class IcariaItemStateProvider {
 		IcariaItemStateProvider.parent(IcariaItems.TAPPED_PLANE_BARREL.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.TRIPLE_PLANE_BARREL_RACK.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.PLANE_BATHTUB.get(), pItemModelGenerators);
+		IcariaItemStateProvider.parent(IcariaItems.PLANE_CRATE.get(), pItemModelGenerators);
+		IcariaItemStateProvider.parent(IcariaItems.ANGLED_PLANE_CRATE.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.PLANE_TROUGH.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.PLANE_STOOL.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.PLANE_CHOPPING_BLOCK.get(), pItemModelGenerators);
@@ -856,6 +868,8 @@ public class IcariaItemStateProvider {
 		IcariaItemStateProvider.parent(IcariaItems.TAPPED_POPULUS_BARREL.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.TRIPLE_POPULUS_BARREL_RACK.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.POPULUS_BATHTUB.get(), pItemModelGenerators);
+		IcariaItemStateProvider.parent(IcariaItems.POPULUS_CRATE.get(), pItemModelGenerators);
+		IcariaItemStateProvider.parent(IcariaItems.ANGLED_POPULUS_CRATE.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.POPULUS_TROUGH.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.POPULUS_STOOL.get(), pItemModelGenerators);
 		IcariaItemStateProvider.parent(IcariaItems.POPULUS_CHOPPING_BLOCK.get(), pItemModelGenerators);

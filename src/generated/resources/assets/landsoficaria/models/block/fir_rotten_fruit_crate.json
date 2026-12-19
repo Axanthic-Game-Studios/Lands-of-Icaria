@@ -1,0 +1,10 @@
+{
+  "parent": "landsoficaria:block/template_rotten_fruit_crate",
+  "textures": {
+    "crate_rot": "landsoficaria:block/crate_rot",
+    "log": "landsoficaria:block/fir_log",
+    "particle": "landsoficaria:block/fir_planks",
+    "planks": "landsoficaria:block/fir_planks",
+    "stripped_log": "landsoficaria:block/stripped_fir_log"
+  }
+}

@@ -41,6 +41,8 @@ public class IcariaTextureSlots {
 	public static final TextureSlot COBWEB_POSITIVE_OPPOSITE = TextureSlot.create("cobweb_positive_opposite");
 	public static final TextureSlot COMMON_LOOT_VASE = TextureSlot.create("common_loot_vase");
 	public static final TextureSlot COOKIE_JAR = TextureSlot.create("cookie_jar");
+	public static final TextureSlot CRATE_FOOD = TextureSlot.create("crate_food");
+	public static final TextureSlot CRATE_ROT = TextureSlot.create("crate_rot");
 	public static final TextureSlot CROP = TextureSlot.create("crop");
 	public static final TextureSlot CROSS = TextureSlot.create("cross");
 	public static final TextureSlot CUPBOARD = TextureSlot.create("cupboard");
@@ -58,6 +60,7 @@ public class IcariaTextureSlots {
 	public static final TextureSlot FLOWER_POT = TextureSlot.create("flower_pot");
 	public static final TextureSlot FLOWERS = TextureSlot.create("flowers");
 	public static final TextureSlot FORGE = TextureSlot.create("forge");
+	public static final TextureSlot GRAINEL = TextureSlot.create("grainel");
 	public static final TextureSlot GRAINITE = TextureSlot.create("grainite");
 	public static final TextureSlot GRAINITE_BRICKS = TextureSlot.create("grainite_bricks");
 	public static final TextureSlot GRAY_STORAGE_VASE = TextureSlot.create("gray_storage_vase");
@@ -79,7 +82,9 @@ public class IcariaTextureSlots {
 	public static final TextureSlot LAVA_STILL = TextureSlot.create("lava_still");
 	public static final TextureSlot LEAVES = TextureSlot.create("leaves");
 	public static final TextureSlot LIGHT_GRAY_STORAGE_VASE_LITE = TextureSlot.create("light_gray_storage_vase_lite");
+	public static final TextureSlot LIGNITE_BLOCK = TextureSlot.create("lignite_block");
 	public static final TextureSlot LITE = TextureSlot.create("lite");
+	public static final TextureSlot LOAM = TextureSlot.create("loam");
 	public static final TextureSlot LOAM_BRICKS = TextureSlot.create("loam_bricks");
 	public static final TextureSlot LOG = TextureSlot.create("log");
 	public static final TextureSlot LOG_TOP = TextureSlot.create("log_top");
@@ -92,6 +97,7 @@ public class IcariaTextureSlots {
 	public static final TextureSlot NECK = TextureSlot.create("neck");
 	public static final TextureSlot NORTH = TextureSlot.create("north");
 	public static final TextureSlot ORANGE_STORAGE_VASE_LITE = TextureSlot.create("orange_storage_vase_lite");
+	public static final TextureSlot ORICHALCUM_BLOCK = TextureSlot.create("orichalcum_block");
 	public static final TextureSlot OVERLAY = TextureSlot.create("overlay");
 	public static final TextureSlot PANE = TextureSlot.create("pane");
 	public static final TextureSlot PARCHMENT = TextureSlot.create("parchment");
@@ -108,6 +114,7 @@ public class IcariaTextureSlots {
 	public static final TextureSlot RED_TERRY_BLOCK = TextureSlot.create("red_terry_block");
 	public static final TextureSlot SHROOM = TextureSlot.create("shroom");
 	public static final TextureSlot SIDE = TextureSlot.create("side");
+	public static final TextureSlot SILKSAND = TextureSlot.create("silksand");
 	public static final TextureSlot SKULL = TextureSlot.create("skull");
 	public static final TextureSlot SMOOTH_CHALKOS_BLOCK = TextureSlot.create("smooth_chalkos_block");
 	public static final TextureSlot SMOOTH_GRAINITE_BRICKS = TextureSlot.create("smooth_grainite_bricks");
@@ -119,7 +126,9 @@ public class IcariaTextureSlots {
 	public static final TextureSlot SMOOTH_MOLYBDENUMSTEEL_BLOCK = TextureSlot.create("smooth_molybdenumsteel_block");
 	public static final TextureSlot SMOOTH_SIDEROS_BLOCK = TextureSlot.create("smooth_sideros_block");
 	public static final TextureSlot SOUTH = TextureSlot.create("south");
+	public static final TextureSlot SPELT_BLOCK_TOP = TextureSlot.create("spelt_block_top");
 	public static final TextureSlot SPELT_FLOUR_JAR = TextureSlot.create("spelt_flour_jar");
+	public static final TextureSlot SPELT_SEEDS_8 = TextureSlot.create("spelt_seeds_8");
 	public static final TextureSlot STATIC_LEFT_GRINDER_CHAIN = TextureSlot.create("static_left_grinder_chain");
 	public static final TextureSlot STATIC_RIGHT_GRINDER_CHAIN = TextureSlot.create("static_right_grinder_chain");
 	public static final TextureSlot STEM = TextureSlot.create("stem");
@@ -147,6 +156,7 @@ public class IcariaTextureSlots {
 	public static final TextureSlot VANADIUMSTEEL_CHAIN = TextureSlot.create("vanadiumsteel_chain");
 	public static final TextureSlot VASE = TextureSlot.create("vase");
 	public static final TextureSlot VINE = TextureSlot.create("vine");
+	public static final TextureSlot VINE_REED_BLOCK = TextureSlot.create("vine_reed_block");
 	public static final TextureSlot VOID_JELLYFISH_JELLY_JAR = TextureSlot.create("void_jellyfish_jelly_jar");
 	public static final TextureSlot VOIDSHALE = TextureSlot.create("voidshale");
 	public static final TextureSlot WALL = TextureSlot.create("wall");

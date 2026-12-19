@@ -540,6 +540,8 @@ public class IcariaBlocks {
 	public static final DeferredHolder<Block, Block> TAPPED_CYPRESS_BARREL = IcariaBlocks.register(IcariaBlockItemIds.TAPPED_CYPRESS_BARREL, IcariaBlocks.propertiesBarrel(MapColor.COLOR_BROWN, IcariaSoundTypes.BARREL), IcariaBarrelBlock::new);
 	public static final DeferredHolder<Block, Block> TRIPLE_CYPRESS_BARREL_RACK = IcariaBlocks.register(IcariaBlockItemIds.TRIPLE_CYPRESS_BARREL_RACK, IcariaBlocks.propertiesBarrel(MapColor.COLOR_BROWN, IcariaSoundTypes.BARREL), TripleBarrelRackBlock::new);
 	public static final DeferredHolder<Block, Block> CYPRESS_BATHTUB = IcariaBlocks.register(IcariaBlockItemIds.CYPRESS_BATHTUB, IcariaBlocks.propertiesBathtub(MapColor.COLOR_BROWN, SoundType.WOOD), BathtubBlock::new);
+	public static final DeferredHolder<Block, Block> CYPRESS_CRATE = IcariaBlocks.register(IcariaBlockItemIds.CYPRESS_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), CrateBlock::new);
+	public static final DeferredHolder<Block, Block> ANGLED_CYPRESS_CRATE = IcariaBlocks.register(IcariaBlockItemIds.ANGLED_CYPRESS_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), AngledCrateBlock::new);
 	public static final DeferredHolder<Block, Block> CYPRESS_TROUGH = IcariaBlocks.register(IcariaBlockItemIds.CYPRESS_TROUGH, IcariaBlocks.propertiesTrough(MapColor.NONE, SoundType.WOOD), TroughBlock::new);
 	public static final DeferredHolder<Block, Block> CYPRESS_STOOL = IcariaBlocks.register(IcariaBlockItemIds.CYPRESS_STOOL, IcariaBlocks.propertiesStool(MapColor.COLOR_BROWN, SoundType.WOOD), StoolBlock::new);
 	public static final DeferredHolder<Block, Block> CYPRESS_CHOPPING_BLOCK = IcariaBlocks.register(IcariaBlockItemIds.CYPRESS_CHOPPING_BLOCK, IcariaBlocks.propertiesWood(MapColor.COLOR_BROWN, SoundType.WOOD), ChoppingBlock::new);
@@ -608,6 +610,8 @@ public class IcariaBlocks {
 	public static final DeferredHolder<Block, Block> TAPPED_DROUGHTROOT_BARREL = IcariaBlocks.register(IcariaBlockItemIds.TAPPED_DROUGHTROOT_BARREL, IcariaBlocks.propertiesBarrel(MapColor.COLOR_GRAY, IcariaSoundTypes.BARREL), IcariaBarrelBlock::new);
 	public static final DeferredHolder<Block, Block> TRIPLE_DROUGHTROOT_BARREL_RACK = IcariaBlocks.register(IcariaBlockItemIds.TRIPLE_DROUGHTROOT_BARREL_RACK, IcariaBlocks.propertiesBarrel(MapColor.COLOR_GRAY, IcariaSoundTypes.BARREL), TripleBarrelRackBlock::new);
 	public static final DeferredHolder<Block, Block> DROUGHTROOT_BATHTUB = IcariaBlocks.register(IcariaBlockItemIds.DROUGHTROOT_BATHTUB, IcariaBlocks.propertiesBathtub(MapColor.COLOR_GRAY, SoundType.WOOD), BathtubBlock::new);
+	public static final DeferredHolder<Block, Block> DROUGHTROOT_CRATE = IcariaBlocks.register(IcariaBlockItemIds.DROUGHTROOT_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), CrateBlock::new);
+	public static final DeferredHolder<Block, Block> ANGLED_DROUGHTROOT_CRATE = IcariaBlocks.register(IcariaBlockItemIds.ANGLED_DROUGHTROOT_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), AngledCrateBlock::new);
 	public static final DeferredHolder<Block, Block> DROUGHTROOT_TROUGH = IcariaBlocks.register(IcariaBlockItemIds.DROUGHTROOT_TROUGH, IcariaBlocks.propertiesTrough(MapColor.NONE, SoundType.WOOD), TroughBlock::new);
 	public static final DeferredHolder<Block, Block> DROUGHTROOT_STOOL = IcariaBlocks.register(IcariaBlockItemIds.DROUGHTROOT_STOOL, IcariaBlocks.propertiesStool(MapColor.COLOR_GRAY, SoundType.WOOD), StoolBlock::new);
 	public static final DeferredHolder<Block, Block> DROUGHTROOT_CHOPPING_BLOCK = IcariaBlocks.register(IcariaBlockItemIds.DROUGHTROOT_CHOPPING_BLOCK, IcariaBlocks.propertiesWood(MapColor.COLOR_BROWN, SoundType.WOOD), ChoppingBlock::new);
@@ -676,6 +680,8 @@ public class IcariaBlocks {
 	public static final DeferredHolder<Block, Block> TAPPED_FIR_BARREL = IcariaBlocks.register(IcariaBlockItemIds.TAPPED_FIR_BARREL, IcariaBlocks.propertiesBarrel(MapColor.COLOR_ORANGE, IcariaSoundTypes.BARREL), IcariaBarrelBlock::new);
 	public static final DeferredHolder<Block, Block> TRIPLE_FIR_BARREL_RACK = IcariaBlocks.register(IcariaBlockItemIds.TRIPLE_FIR_BARREL_RACK, IcariaBlocks.propertiesBarrel(MapColor.COLOR_ORANGE, IcariaSoundTypes.BARREL), TripleBarrelRackBlock::new);
 	public static final DeferredHolder<Block, Block> FIR_BATHTUB = IcariaBlocks.register(IcariaBlockItemIds.FIR_BATHTUB, IcariaBlocks.propertiesBathtub(MapColor.COLOR_ORANGE, SoundType.WOOD), BathtubBlock::new);
+	public static final DeferredHolder<Block, Block> FIR_CRATE = IcariaBlocks.register(IcariaBlockItemIds.FIR_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), CrateBlock::new);
+	public static final DeferredHolder<Block, Block> ANGLED_FIR_CRATE = IcariaBlocks.register(IcariaBlockItemIds.ANGLED_FIR_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), AngledCrateBlock::new);
 	public static final DeferredHolder<Block, Block> FIR_TROUGH = IcariaBlocks.register(IcariaBlockItemIds.FIR_TROUGH, IcariaBlocks.propertiesTrough(MapColor.NONE, SoundType.WOOD), TroughBlock::new);
 	public static final DeferredHolder<Block, Block> FIR_STOOL = IcariaBlocks.register(IcariaBlockItemIds.FIR_STOOL, IcariaBlocks.propertiesStool(MapColor.COLOR_ORANGE, SoundType.WOOD), StoolBlock::new);
 	public static final DeferredHolder<Block, Block> FIR_CHOPPING_BLOCK = IcariaBlocks.register(IcariaBlockItemIds.FIR_CHOPPING_BLOCK, IcariaBlocks.propertiesWood(MapColor.COLOR_BROWN, SoundType.WOOD), ChoppingBlock::new);
@@ -744,6 +750,8 @@ public class IcariaBlocks {
 	public static final DeferredHolder<Block, Block> TAPPED_LAUREL_BARREL = IcariaBlocks.register(IcariaBlockItemIds.TAPPED_LAUREL_BARREL, IcariaBlocks.propertiesBarrel(MapColor.COLOR_BROWN, IcariaSoundTypes.BARREL), IcariaBarrelBlock::new);
 	public static final DeferredHolder<Block, Block> TRIPLE_LAUREL_BARREL_RACK = IcariaBlocks.register(IcariaBlockItemIds.TRIPLE_LAUREL_BARREL_RACK, IcariaBlocks.propertiesBarrel(MapColor.COLOR_BROWN, IcariaSoundTypes.BARREL), TripleBarrelRackBlock::new);
 	public static final DeferredHolder<Block, Block> LAUREL_BATHTUB = IcariaBlocks.register(IcariaBlockItemIds.LAUREL_BATHTUB, IcariaBlocks.propertiesBathtub(MapColor.COLOR_BROWN, SoundType.WOOD), BathtubBlock::new);
+	public static final DeferredHolder<Block, Block> LAUREL_CRATE = IcariaBlocks.register(IcariaBlockItemIds.LAUREL_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), CrateBlock::new);
+	public static final DeferredHolder<Block, Block> ANGLED_LAUREL_CRATE = IcariaBlocks.register(IcariaBlockItemIds.ANGLED_LAUREL_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), AngledCrateBlock::new);
 	public static final DeferredHolder<Block, Block> LAUREL_TROUGH = IcariaBlocks.register(IcariaBlockItemIds.LAUREL_TROUGH, IcariaBlocks.propertiesTrough(MapColor.NONE, SoundType.WOOD), TroughBlock::new);
 	public static final DeferredHolder<Block, Block> LAUREL_STOOL = IcariaBlocks.register(IcariaBlockItemIds.LAUREL_STOOL, IcariaBlocks.propertiesStool(MapColor.COLOR_BROWN, SoundType.WOOD), StoolBlock::new);
 	public static final DeferredHolder<Block, Block> LAUREL_CHOPPING_BLOCK = IcariaBlocks.register(IcariaBlockItemIds.LAUREL_CHOPPING_BLOCK, IcariaBlocks.propertiesWood(MapColor.COLOR_BROWN, SoundType.WOOD), ChoppingBlock::new);
@@ -812,6 +820,8 @@ public class IcariaBlocks {
 	public static final DeferredHolder<Block, Block> TAPPED_OLIVE_BARREL = IcariaBlocks.register(IcariaBlockItemIds.TAPPED_OLIVE_BARREL, IcariaBlocks.propertiesBarrel(MapColor.COLOR_ORANGE, IcariaSoundTypes.BARREL), IcariaBarrelBlock::new);
 	public static final DeferredHolder<Block, Block> TRIPLE_OLIVE_BARREL_RACK = IcariaBlocks.register(IcariaBlockItemIds.TRIPLE_OLIVE_BARREL_RACK, IcariaBlocks.propertiesBarrel(MapColor.COLOR_ORANGE, IcariaSoundTypes.BARREL), TripleBarrelRackBlock::new);
 	public static final DeferredHolder<Block, Block> OLIVE_BATHTUB = IcariaBlocks.register(IcariaBlockItemIds.OLIVE_BATHTUB, IcariaBlocks.propertiesBathtub(MapColor.COLOR_ORANGE, SoundType.WOOD), BathtubBlock::new);
+	public static final DeferredHolder<Block, Block> OLIVE_CRATE = IcariaBlocks.register(IcariaBlockItemIds.OLIVE_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), CrateBlock::new);
+	public static final DeferredHolder<Block, Block> ANGLED_OLIVE_CRATE = IcariaBlocks.register(IcariaBlockItemIds.ANGLED_OLIVE_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), AngledCrateBlock::new);
 	public static final DeferredHolder<Block, Block> OLIVE_TROUGH = IcariaBlocks.register(IcariaBlockItemIds.OLIVE_TROUGH, IcariaBlocks.propertiesTrough(MapColor.NONE, SoundType.WOOD), TroughBlock::new);
 	public static final DeferredHolder<Block, Block> OLIVE_STOOL = IcariaBlocks.register(IcariaBlockItemIds.OLIVE_STOOL, IcariaBlocks.propertiesStool(MapColor.COLOR_ORANGE, SoundType.WOOD), StoolBlock::new);
 	public static final DeferredHolder<Block, Block> OLIVE_CHOPPING_BLOCK = IcariaBlocks.register(IcariaBlockItemIds.OLIVE_CHOPPING_BLOCK, IcariaBlocks.propertiesWood(MapColor.COLOR_BROWN, SoundType.WOOD), ChoppingBlock::new);
@@ -880,6 +890,8 @@ public class IcariaBlocks {
 	public static final DeferredHolder<Block, Block> TAPPED_PLANE_BARREL = IcariaBlocks.register(IcariaBlockItemIds.TAPPED_PLANE_BARREL, IcariaBlocks.propertiesBarrel(MapColor.COLOR_BROWN, IcariaSoundTypes.BARREL), IcariaBarrelBlock::new);
 	public static final DeferredHolder<Block, Block> TRIPLE_PLANE_BARREL_RACK = IcariaBlocks.register(IcariaBlockItemIds.TRIPLE_PLANE_BARREL_RACK, IcariaBlocks.propertiesBarrel(MapColor.COLOR_BROWN, IcariaSoundTypes.BARREL), TripleBarrelRackBlock::new);
 	public static final DeferredHolder<Block, Block> PLANE_BATHTUB = IcariaBlocks.register(IcariaBlockItemIds.PLANE_BATHTUB, IcariaBlocks.propertiesBathtub(MapColor.COLOR_BROWN, SoundType.WOOD), BathtubBlock::new);
+	public static final DeferredHolder<Block, Block> PLANE_CRATE = IcariaBlocks.register(IcariaBlockItemIds.PLANE_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), CrateBlock::new);
+	public static final DeferredHolder<Block, Block> ANGLED_PLANE_CRATE = IcariaBlocks.register(IcariaBlockItemIds.ANGLED_PLANE_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), AngledCrateBlock::new);
 	public static final DeferredHolder<Block, Block> PLANE_TROUGH = IcariaBlocks.register(IcariaBlockItemIds.PLANE_TROUGH, IcariaBlocks.propertiesTrough(MapColor.NONE, SoundType.WOOD), TroughBlock::new);
 	public static final DeferredHolder<Block, Block> PLANE_STOOL = IcariaBlocks.register(IcariaBlockItemIds.PLANE_STOOL, IcariaBlocks.propertiesStool(MapColor.COLOR_BROWN, SoundType.WOOD), StoolBlock::new);
 	public static final DeferredHolder<Block, Block> PLANE_CHOPPING_BLOCK = IcariaBlocks.register(IcariaBlockItemIds.PLANE_CHOPPING_BLOCK, IcariaBlocks.propertiesWood(MapColor.COLOR_BROWN, SoundType.WOOD), ChoppingBlock::new);
@@ -948,6 +960,8 @@ public class IcariaBlocks {
 	public static final DeferredHolder<Block, Block> TAPPED_POPULUS_BARREL = IcariaBlocks.register(IcariaBlockItemIds.TAPPED_POPULUS_BARREL, IcariaBlocks.propertiesBarrel(MapColor.COLOR_GREEN, IcariaSoundTypes.BARREL), IcariaBarrelBlock::new);
 	public static final DeferredHolder<Block, Block> TRIPLE_POPULUS_BARREL_RACK = IcariaBlocks.register(IcariaBlockItemIds.TRIPLE_POPULUS_BARREL_RACK, IcariaBlocks.propertiesBarrel(MapColor.COLOR_GREEN, IcariaSoundTypes.BARREL), TripleBarrelRackBlock::new);
 	public static final DeferredHolder<Block, Block> POPULUS_BATHTUB = IcariaBlocks.register(IcariaBlockItemIds.POPULUS_BATHTUB, IcariaBlocks.propertiesBathtub(MapColor.COLOR_GREEN, SoundType.WOOD), BathtubBlock::new);
+	public static final DeferredHolder<Block, Block> POPULUS_CRATE = IcariaBlocks.register(IcariaBlockItemIds.POPULUS_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), CrateBlock::new);
+	public static final DeferredHolder<Block, Block> ANGLED_POPULUS_CRATE = IcariaBlocks.register(IcariaBlockItemIds.ANGLED_POPULUS_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), AngledCrateBlock::new);
 	public static final DeferredHolder<Block, Block> POPULUS_TROUGH = IcariaBlocks.register(IcariaBlockItemIds.POPULUS_TROUGH, IcariaBlocks.propertiesTrough(MapColor.NONE, SoundType.WOOD), TroughBlock::new);
 	public static final DeferredHolder<Block, Block> POPULUS_STOOL = IcariaBlocks.register(IcariaBlockItemIds.POPULUS_STOOL, IcariaBlocks.propertiesStool(MapColor.COLOR_GREEN, SoundType.WOOD), StoolBlock::new);
 	public static final DeferredHolder<Block, Block> POPULUS_CHOPPING_BLOCK = IcariaBlocks.register(IcariaBlockItemIds.POPULUS_CHOPPING_BLOCK, IcariaBlocks.propertiesWood(MapColor.COLOR_BROWN, SoundType.WOOD), ChoppingBlock::new);
@@ -1361,6 +1375,10 @@ public class IcariaBlocks {
 
 	public static BlockBehaviour.Properties propertiesBathtub(MapColor pMapColor, SoundType pSoundType) {
 		return BlockBehaviour.Properties.of().instrument(NoteBlockInstrument.BASS).mapColor(pMapColor).pushReaction(PushReaction.IMMOVEABLE).sound(pSoundType).destroyTime(2.0F).explosionResistance(3.0F).noOcclusion();
+	}
+
+	public static BlockBehaviour.Properties propertiesCrate(MapColor pMapColor, SoundType pSoundType) {
+		return BlockBehaviour.Properties.of().instrument(NoteBlockInstrument.BASS).mapColor(pMapColor).pushReaction(PushReaction.POPPED).sound(pSoundType).destroyTime(2.0F).explosionResistance(3.0F).noOcclusion();
 	}
 
 	public static BlockBehaviour.Properties propertiesTrough(MapColor pMapColor, SoundType pSoundType) {

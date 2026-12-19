@@ -1,0 +1,10 @@
+{
+  "parent": "landsoficaria:block/template_fruit_crate",
+  "textures": {
+    "crate_food": "landsoficaria:block/crate_food",
+    "log": "landsoficaria:block/cypress_log",
+    "particle": "landsoficaria:block/cypress_planks",
+    "planks": "landsoficaria:block/cypress_planks",
+    "stripped_log": "landsoficaria:block/stripped_cypress_log"
+  }
+}

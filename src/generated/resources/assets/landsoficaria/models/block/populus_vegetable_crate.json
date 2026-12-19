@@ -1,0 +1,10 @@
+{
+  "parent": "landsoficaria:block/template_vegetable_crate",
+  "textures": {
+    "crate_food": "landsoficaria:block/crate_food",
+    "log": "landsoficaria:block/populus_log",
+    "particle": "landsoficaria:block/populus_planks",
+    "planks": "landsoficaria:block/populus_planks",
+    "stripped_log": "landsoficaria:block/stripped_populus_log"
+  }
+}

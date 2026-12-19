@@ -1,0 +1,10 @@
+{
+  "parent": "landsoficaria:block/template_vine_reed_crate",
+  "textures": {
+    "log": "landsoficaria:block/laurel_log",
+    "particle": "landsoficaria:block/laurel_planks",
+    "planks": "landsoficaria:block/laurel_planks",
+    "stripped_log": "landsoficaria:block/stripped_laurel_log",
+    "vine_reed_block": "landsoficaria:block/vine_reed_block"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "parent": "landsoficaria:block/template_spelt_crate",
+  "textures": {
+    "log": "landsoficaria:block/olive_log",
+    "particle": "landsoficaria:block/olive_planks",
+    "planks": "landsoficaria:block/olive_planks",
+    "spelt_block_top": "landsoficaria:block/spelt_block_top",
+    "spelt_seeds_8": "landsoficaria:block/spelt_seeds_8",
+    "stripped_log": "landsoficaria:block/stripped_olive_log"
+  }
+}

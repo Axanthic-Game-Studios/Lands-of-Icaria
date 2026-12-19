@@ -40,6 +40,7 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.cobweb(pBlockModelGenerators);
 		IcariaBlockStateProvider.cookieJar(pBlockModelGenerators);
 		IcariaBlockStateProvider.countertop(pBlockModelGenerators);
+		IcariaBlockStateProvider.crate(pBlockModelGenerators);
 		IcariaBlockStateProvider.deadDroughtrootLog(pBlockModelGenerators);
 		IcariaBlockStateProvider.deadLog(pBlockModelGenerators);
 		IcariaBlockStateProvider.directional(pBlockModelGenerators);
@@ -542,6 +543,16 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.countertop(IcariaBlocks.POPULUS_COUNTERTOP.get(), pBlockModelGenerators);
 	}
 
+	public static void crate(BlockModelGenerators pBlockModelGenerators) {
+		IcariaBlockStateProvider.crate(IcariaBlocks.CYPRESS_CRATE.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.crate(IcariaBlocks.DROUGHTROOT_CRATE.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.crate(IcariaBlocks.FIR_CRATE.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.crate(IcariaBlocks.LAUREL_CRATE.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.crate(IcariaBlocks.OLIVE_CRATE.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.crate(IcariaBlocks.PLANE_CRATE.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.crate(IcariaBlocks.POPULUS_CRATE.get(), pBlockModelGenerators);
+	}
+
 	public static void deadDroughtrootLog(BlockModelGenerators pBlockModelGenerators) {
 		IcariaBlockStateProvider.deadDroughtrootLog(IcariaBlocks.DEAD_DROUGHTROOT_LOG.get(), pBlockModelGenerators);
 	}
@@ -677,6 +688,7 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.SMALL_BOWLS.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.PLATES.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.CYPRESS_FIREWOOD.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.horizontal1(IcariaBlocks.ANGLED_CYPRESS_CRATE.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.CYPRESS_TROUGH.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.CYPRESS_CUTTING_BOARD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.CYPRESS_HERB_HOLDER.get(), pBlockModelGenerators);
@@ -695,6 +707,7 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.CYPRESS_HUTCH.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.CYPRESS_LADDER.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.DROUGHTROOT_FIREWOOD.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.horizontal1(IcariaBlocks.ANGLED_DROUGHTROOT_CRATE.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.DROUGHTROOT_TROUGH.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.DROUGHTROOT_CUTTING_BOARD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.DROUGHTROOT_HERB_HOLDER.get(), pBlockModelGenerators);
@@ -713,6 +726,7 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.DROUGHTROOT_HUTCH.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.DROUGHTROOT_LADDER.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.FIR_FIREWOOD.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.horizontal1(IcariaBlocks.ANGLED_FIR_CRATE.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.FIR_TROUGH.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.FIR_CUTTING_BOARD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.FIR_HERB_HOLDER.get(), pBlockModelGenerators);
@@ -731,6 +745,7 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.FIR_HUTCH.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.FIR_LADDER.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.LAUREL_FIREWOOD.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.horizontal1(IcariaBlocks.ANGLED_LAUREL_CRATE.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.LAUREL_TROUGH.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.LAUREL_CUTTING_BOARD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.LAUREL_HERB_HOLDER.get(), pBlockModelGenerators);
@@ -749,6 +764,7 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.LAUREL_HUTCH.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.LAUREL_LADDER.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.OLIVE_FIREWOOD.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.horizontal1(IcariaBlocks.ANGLED_OLIVE_CRATE.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.OLIVE_TROUGH.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.OLIVE_CUTTING_BOARD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.OLIVE_HERB_HOLDER.get(), pBlockModelGenerators);
@@ -767,6 +783,7 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.OLIVE_HUTCH.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.OLIVE_LADDER.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.PLANE_FIREWOOD.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.horizontal1(IcariaBlocks.ANGLED_PLANE_CRATE.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.PLANE_TROUGH.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.PLANE_CUTTING_BOARD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.PLANE_HERB_HOLDER.get(), pBlockModelGenerators);
@@ -785,6 +802,7 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.PLANE_HUTCH.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.PLANE_LADDER.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.POPULUS_FIREWOOD.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.horizontal1(IcariaBlocks.ANGLED_POPULUS_CRATE.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.POPULUS_TROUGH.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.POPULUS_CUTTING_BOARD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.POPULUS_HERB_HOLDER.get(), pBlockModelGenerators);
@@ -3370,6 +3388,69 @@ public class IcariaBlockStateProvider {
 				.select(Direction.EAST, Candle.PINK_CANDLE, 4, true, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile("pink_candle", pBlock, "lit_4")).with(BlockModelGenerators.Y_ROT_90)))
 				.select(Direction.SOUTH, Candle.PINK_CANDLE, 4, true, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile("pink_candle", pBlock, "lit_4")).with(BlockModelGenerators.Y_ROT_180)))
 				.select(Direction.WEST, Candle.PINK_CANDLE, 4, true, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile("pink_candle", pBlock, "lit_4")).with(BlockModelGenerators.Y_ROT_270)))
+			)
+		);
+	}
+
+	public static void crate(Block pBlock, BlockModelGenerators pBlockModelGenerators) {
+		pBlockModelGenerators.blockStateOutput.accept(MultiVariantGenerator.dispatch(pBlock)
+			.with(PropertyDispatch.initial(BlockStateProperties.HORIZONTAL_FACING, IcariaBlockStateProperties.CRATE)
+				.select(Direction.NORTH, Crate.ANTHRACITE, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "anthracite_crate"))))
+				.select(Direction.NORTH, Crate.EMPTY, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "empty"))))
+				.select(Direction.NORTH, Crate.FRUIT, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "fruit_crate"))))
+				.select(Direction.NORTH, Crate.GRAINEL, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "grainel_crate"))))
+				.select(Direction.NORTH, Crate.LIGNITE, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "lignite_crate"))))
+				.select(Direction.NORTH, Crate.LOAM, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "loam_crate"))))
+				.select(Direction.NORTH, Crate.NETHER_WART, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "nether_wart_crate"))))
+				.select(Direction.NORTH, Crate.ORICHALCUM, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "orichalcum_crate"))))
+				.select(Direction.NORTH, Crate.ROT, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "rot_crate"))))
+				.select(Direction.NORTH, Crate.ROTTEN_FRUIT, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "rotten_fruit_crate"))))
+				.select(Direction.NORTH, Crate.SILKSAND, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "silksand_crate"))))
+				.select(Direction.NORTH, Crate.SPELT, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "spelt_crate"))))
+				.select(Direction.NORTH, Crate.VEGETABLE, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "vegetable_crate"))))
+				.select(Direction.NORTH, Crate.VINE_REED, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "vine_reed_crate"))))
+				.select(Direction.EAST, Crate.ANTHRACITE, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "anthracite_crate")).with(BlockModelGenerators.Y_ROT_90)))
+				.select(Direction.EAST, Crate.EMPTY, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "empty")).with(BlockModelGenerators.Y_ROT_90)))
+				.select(Direction.EAST, Crate.FRUIT, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "fruit_crate")).with(BlockModelGenerators.Y_ROT_90)))
+				.select(Direction.EAST, Crate.GRAINEL, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "grainel_crate")).with(BlockModelGenerators.Y_ROT_90)))
+				.select(Direction.EAST, Crate.LIGNITE, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "lignite_crate")).with(BlockModelGenerators.Y_ROT_90)))
+				.select(Direction.EAST, Crate.LOAM, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "loam_crate")).with(BlockModelGenerators.Y_ROT_90)))
+				.select(Direction.EAST, Crate.NETHER_WART, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "nether_wart_crate")).with(BlockModelGenerators.Y_ROT_90)))
+				.select(Direction.EAST, Crate.ORICHALCUM, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "orichalcum_crate")).with(BlockModelGenerators.Y_ROT_90)))
+				.select(Direction.EAST, Crate.ROT, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "rot_crate")).with(BlockModelGenerators.Y_ROT_90)))
+				.select(Direction.EAST, Crate.ROTTEN_FRUIT, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "rotten_fruit_crate")).with(BlockModelGenerators.Y_ROT_90)))
+				.select(Direction.EAST, Crate.SILKSAND, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "silksand_crate")).with(BlockModelGenerators.Y_ROT_90)))
+				.select(Direction.EAST, Crate.SPELT, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "spelt_crate")).with(BlockModelGenerators.Y_ROT_90)))
+				.select(Direction.EAST, Crate.VEGETABLE, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "vegetable_crate")).with(BlockModelGenerators.Y_ROT_90)))
+				.select(Direction.EAST, Crate.VINE_REED, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "vine_reed_crate")).with(BlockModelGenerators.Y_ROT_90)))
+				.select(Direction.SOUTH, Crate.ANTHRACITE, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "anthracite_crate")).with(BlockModelGenerators.Y_ROT_180)))
+				.select(Direction.SOUTH, Crate.EMPTY, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "empty")).with(BlockModelGenerators.Y_ROT_180)))
+				.select(Direction.SOUTH, Crate.FRUIT, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "fruit_crate")).with(BlockModelGenerators.Y_ROT_180)))
+				.select(Direction.SOUTH, Crate.GRAINEL, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "grainel_crate")).with(BlockModelGenerators.Y_ROT_180)))
+				.select(Direction.SOUTH, Crate.LIGNITE, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "lignite_crate")).with(BlockModelGenerators.Y_ROT_180)))
+				.select(Direction.SOUTH, Crate.LOAM, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "loam_crate")).with(BlockModelGenerators.Y_ROT_180)))
+				.select(Direction.SOUTH, Crate.NETHER_WART, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "nether_wart_crate")).with(BlockModelGenerators.Y_ROT_180)))
+				.select(Direction.SOUTH, Crate.ORICHALCUM, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "orichalcum_crate")).with(BlockModelGenerators.Y_ROT_180)))
+				.select(Direction.SOUTH, Crate.ROT, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "rot_crate")).with(BlockModelGenerators.Y_ROT_180)))
+				.select(Direction.SOUTH, Crate.ROTTEN_FRUIT, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "rotten_fruit_crate")).with(BlockModelGenerators.Y_ROT_180)))
+				.select(Direction.SOUTH, Crate.SILKSAND, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "silksand_crate")).with(BlockModelGenerators.Y_ROT_180)))
+				.select(Direction.SOUTH, Crate.SPELT, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "spelt_crate")).with(BlockModelGenerators.Y_ROT_180)))
+				.select(Direction.SOUTH, Crate.VEGETABLE, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "vegetable_crate")).with(BlockModelGenerators.Y_ROT_180)))
+				.select(Direction.SOUTH, Crate.VINE_REED, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "vine_reed_crate")).with(BlockModelGenerators.Y_ROT_180)))
+				.select(Direction.WEST, Crate.ANTHRACITE, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "anthracite_crate")).with(BlockModelGenerators.Y_ROT_270)))
+				.select(Direction.WEST, Crate.EMPTY, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "empty")).with(BlockModelGenerators.Y_ROT_270)))
+				.select(Direction.WEST, Crate.FRUIT, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "fruit_crate")).with(BlockModelGenerators.Y_ROT_270)))
+				.select(Direction.WEST, Crate.GRAINEL, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "grainel_crate")).with(BlockModelGenerators.Y_ROT_270)))
+				.select(Direction.WEST, Crate.LIGNITE, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "lignite_crate")).with(BlockModelGenerators.Y_ROT_270)))
+				.select(Direction.WEST, Crate.LOAM, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "loam_crate")).with(BlockModelGenerators.Y_ROT_270)))
+				.select(Direction.WEST, Crate.NETHER_WART, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "nether_wart_crate")).with(BlockModelGenerators.Y_ROT_270)))
+				.select(Direction.WEST, Crate.ORICHALCUM, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "orichalcum_crate")).with(BlockModelGenerators.Y_ROT_270)))
+				.select(Direction.WEST, Crate.ROT, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "rot_crate")).with(BlockModelGenerators.Y_ROT_270)))
+				.select(Direction.WEST, Crate.ROTTEN_FRUIT, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "rotten_fruit_crate")).with(BlockModelGenerators.Y_ROT_270)))
+				.select(Direction.WEST, Crate.SILKSAND, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "silksand_crate")).with(BlockModelGenerators.Y_ROT_270)))
+				.select(Direction.WEST, Crate.SPELT, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "spelt_crate")).with(BlockModelGenerators.Y_ROT_270)))
+				.select(Direction.WEST, Crate.VEGETABLE, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "vegetable_crate")).with(BlockModelGenerators.Y_ROT_270)))
+				.select(Direction.WEST, Crate.VINE_REED, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "crate", "vine_reed_crate")).with(BlockModelGenerators.Y_ROT_270)))
 			)
 		);
 	}

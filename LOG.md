@@ -11,6 +11,7 @@ Additions
 - Candle, Flower Pot, Mortar, Pot, Basin and Raised Basin Countertop Blocks for each Wood Type
 - Cupboard Blocks, Broken Cupboard Blocks and Cupboard Blocks with Dishes, Flasks, Pots and a Vase for each Wood Type
 - Cutting Board Blocks for each Wood Type
+- Crate Block and Angled Crate Block for each Wood Type
 - Fireplace Blocks
 - Firewood and Firewood Wedge Blocks for each Wood Type
 - Flask Block

@@ -38,6 +38,7 @@ public class IcariaBlockStateProperties {
 
 	public static final EnumProperty<Candle> CANDLE = EnumProperty.create("candle", Candle.class);
 	public static final EnumProperty<Chessboard> CHESSBOARD = EnumProperty.create("chessboard", Chessboard.class);
+	public static final EnumProperty<Crate> CRATE = EnumProperty.create("crate", Crate.class);
 	public static final EnumProperty<DepthPair> DEPTH_PAIR = EnumProperty.create("depth_pair", DepthPair.class);
 	public static final EnumProperty<DepthSpan> DEPTH_SPAN = EnumProperty.create("depth_span", DepthSpan.class);
 	public static final EnumProperty<Fill> FILL = EnumProperty.create("fill", Fill.class);

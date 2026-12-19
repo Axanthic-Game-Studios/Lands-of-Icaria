@@ -21,6 +21,7 @@ public class IcariaLootTableProvider extends LootTableProvider {
 				new LootTableProvider.SubProviderEntry(IcariaBlockInteractLootSubProvider::new, LootContextParamSets.BLOCK_INTERACT),
 				new LootTableProvider.SubProviderEntry(IcariaBlockLootSubProvider::new, LootContextParamSets.BLOCK),
 				new LootTableProvider.SubProviderEntry(IcariaChestLootSubProvider::new, LootContextParamSets.CHEST),
+				new LootTableProvider.SubProviderEntry(IcariaCrateLootSubProvider::new, LootContextParamSets.CHEST),
 				new LootTableProvider.SubProviderEntry(IcariaDecoratedPotLootSubProvider::new, LootContextParamSets.CHEST),
 				new LootTableProvider.SubProviderEntry(IcariaEntityLootSubProvider::new, LootContextParamSets.ENTITY),
 				new LootTableProvider.SubProviderEntry(IcariaLootVaseLootSubProvider::new, LootContextParamSets.CHEST),

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "landsoficaria:block/angled_fir_crate",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "landsoficaria:block/angled_fir_crate"
+    },
+    "facing=south": {
+      "model": "landsoficaria:block/angled_fir_crate",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "landsoficaria:block/angled_fir_crate",
+      "y": 270
+    }
+  }
+}

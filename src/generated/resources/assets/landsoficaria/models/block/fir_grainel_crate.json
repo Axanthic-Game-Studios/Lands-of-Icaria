@@ -1,0 +1,10 @@
+{
+  "parent": "landsoficaria:block/template_grainel_crate",
+  "textures": {
+    "grainel": "landsoficaria:block/grainel",
+    "log": "landsoficaria:block/fir_log",
+    "particle": "landsoficaria:block/fir_planks",
+    "planks": "landsoficaria:block/fir_planks",
+    "stripped_log": "landsoficaria:block/stripped_fir_log"
+  }
+}

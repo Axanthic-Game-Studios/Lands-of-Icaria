@@ -1086,6 +1086,8 @@ public class IcariaCommonEvents {
 			pEvent.accept(IcariaItems.TAPPED_CYPRESS_BARREL.get());
 			pEvent.accept(IcariaItems.TRIPLE_CYPRESS_BARREL_RACK.get());
 			pEvent.accept(IcariaItems.CYPRESS_BATHTUB.get());
+			pEvent.accept(IcariaItems.CYPRESS_CRATE.get());
+			pEvent.accept(IcariaItems.ANGLED_CYPRESS_CRATE.get());
 			pEvent.accept(IcariaItems.CYPRESS_TROUGH.get());
 			pEvent.accept(IcariaItems.CYPRESS_STOOL.get());
 			pEvent.accept(IcariaItems.CYPRESS_CHOPPING_BLOCK.get());
@@ -1150,6 +1152,8 @@ public class IcariaCommonEvents {
 			pEvent.accept(IcariaItems.TAPPED_DROUGHTROOT_BARREL.get());
 			pEvent.accept(IcariaItems.TRIPLE_DROUGHTROOT_BARREL_RACK.get());
 			pEvent.accept(IcariaItems.DROUGHTROOT_BATHTUB.get());
+			pEvent.accept(IcariaItems.DROUGHTROOT_CRATE.get());
+			pEvent.accept(IcariaItems.ANGLED_DROUGHTROOT_CRATE.get());
 			pEvent.accept(IcariaItems.DROUGHTROOT_TROUGH.get());
 			pEvent.accept(IcariaItems.DROUGHTROOT_STOOL.get());
 			pEvent.accept(IcariaItems.DROUGHTROOT_CHOPPING_BLOCK.get());
@@ -1214,6 +1218,8 @@ public class IcariaCommonEvents {
 			pEvent.accept(IcariaItems.TAPPED_FIR_BARREL.get());
 			pEvent.accept(IcariaItems.TRIPLE_FIR_BARREL_RACK.get());
 			pEvent.accept(IcariaItems.FIR_BATHTUB.get());
+			pEvent.accept(IcariaItems.FIR_CRATE.get());
+			pEvent.accept(IcariaItems.ANGLED_FIR_CRATE.get());
 			pEvent.accept(IcariaItems.FIR_TROUGH.get());
 			pEvent.accept(IcariaItems.FIR_STOOL.get());
 			pEvent.accept(IcariaItems.FIR_CHOPPING_BLOCK.get());
@@ -1278,6 +1284,8 @@ public class IcariaCommonEvents {
 			pEvent.accept(IcariaItems.TAPPED_LAUREL_BARREL.get());
 			pEvent.accept(IcariaItems.TRIPLE_LAUREL_BARREL_RACK.get());
 			pEvent.accept(IcariaItems.LAUREL_BATHTUB.get());
+			pEvent.accept(IcariaItems.LAUREL_CRATE.get());
+			pEvent.accept(IcariaItems.ANGLED_LAUREL_CRATE.get());
 			pEvent.accept(IcariaItems.LAUREL_TROUGH.get());
 			pEvent.accept(IcariaItems.LAUREL_STOOL.get());
 			pEvent.accept(IcariaItems.LAUREL_CHOPPING_BLOCK.get());
@@ -1342,6 +1350,8 @@ public class IcariaCommonEvents {
 			pEvent.accept(IcariaItems.TAPPED_OLIVE_BARREL.get());
 			pEvent.accept(IcariaItems.TRIPLE_OLIVE_BARREL_RACK.get());
 			pEvent.accept(IcariaItems.OLIVE_BATHTUB.get());
+			pEvent.accept(IcariaItems.OLIVE_CRATE.get());
+			pEvent.accept(IcariaItems.ANGLED_OLIVE_CRATE.get());
 			pEvent.accept(IcariaItems.OLIVE_TROUGH.get());
 			pEvent.accept(IcariaItems.OLIVE_STOOL.get());
 			pEvent.accept(IcariaItems.OLIVE_CHOPPING_BLOCK.get());
@@ -1406,6 +1416,8 @@ public class IcariaCommonEvents {
 			pEvent.accept(IcariaItems.TAPPED_PLANE_BARREL.get());
 			pEvent.accept(IcariaItems.TRIPLE_PLANE_BARREL_RACK.get());
 			pEvent.accept(IcariaItems.PLANE_BATHTUB.get());
+			pEvent.accept(IcariaItems.PLANE_CRATE.get());
+			pEvent.accept(IcariaItems.ANGLED_PLANE_CRATE.get());
 			pEvent.accept(IcariaItems.PLANE_TROUGH.get());
 			pEvent.accept(IcariaItems.PLANE_STOOL.get());
 			pEvent.accept(IcariaItems.PLANE_CHOPPING_BLOCK.get());
@@ -1470,6 +1482,8 @@ public class IcariaCommonEvents {
 			pEvent.accept(IcariaItems.TAPPED_POPULUS_BARREL.get());
 			pEvent.accept(IcariaItems.TRIPLE_POPULUS_BARREL_RACK.get());
 			pEvent.accept(IcariaItems.POPULUS_BATHTUB.get());
+			pEvent.accept(IcariaItems.POPULUS_CRATE.get());
+			pEvent.accept(IcariaItems.ANGLED_POPULUS_CRATE.get());
 			pEvent.accept(IcariaItems.POPULUS_TROUGH.get());
 			pEvent.accept(IcariaItems.POPULUS_STOOL.get());
 			pEvent.accept(IcariaItems.POPULUS_CHOPPING_BLOCK.get());

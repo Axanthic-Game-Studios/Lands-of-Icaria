@@ -1,0 +1,214 @@
+{
+  "variants": {
+    "crate=anthracite,facing=east": {
+      "model": "landsoficaria:block/fir_anthracite_crate",
+      "y": 90
+    },
+    "crate=anthracite,facing=north": {
+      "model": "landsoficaria:block/fir_anthracite_crate"
+    },
+    "crate=anthracite,facing=south": {
+      "model": "landsoficaria:block/fir_anthracite_crate",
+      "y": 180
+    },
+    "crate=anthracite,facing=west": {
+      "model": "landsoficaria:block/fir_anthracite_crate",
+      "y": 270
+    },
+    "crate=empty,facing=east": {
+      "model": "landsoficaria:block/fir_crate_empty",
+      "y": 90
+    },
+    "crate=empty,facing=north": {
+      "model": "landsoficaria:block/fir_crate_empty"
+    },
+    "crate=empty,facing=south": {
+      "model": "landsoficaria:block/fir_crate_empty",
+      "y": 180
+    },
+    "crate=empty,facing=west": {
+      "model": "landsoficaria:block/fir_crate_empty",
+      "y": 270
+    },
+    "crate=fruit,facing=east": {
+      "model": "landsoficaria:block/fir_fruit_crate",
+      "y": 90
+    },
+    "crate=fruit,facing=north": {
+      "model": "landsoficaria:block/fir_fruit_crate"
+    },
+    "crate=fruit,facing=south": {
+      "model": "landsoficaria:block/fir_fruit_crate",
+      "y": 180
+    },
+    "crate=fruit,facing=west": {
+      "model": "landsoficaria:block/fir_fruit_crate",
+      "y": 270
+    },
+    "crate=grainel,facing=east": {
+      "model": "landsoficaria:block/fir_grainel_crate",
+      "y": 90
+    },
+    "crate=grainel,facing=north": {
+      "model": "landsoficaria:block/fir_grainel_crate"
+    },
+    "crate=grainel,facing=south": {
+      "model": "landsoficaria:block/fir_grainel_crate",
+      "y": 180
+    },
+    "crate=grainel,facing=west": {
+      "model": "landsoficaria:block/fir_grainel_crate",
+      "y": 270
+    },
+    "crate=lignite,facing=east": {
+      "model": "landsoficaria:block/fir_lignite_crate",
+      "y": 90
+    },
+    "crate=lignite,facing=north": {
+      "model": "landsoficaria:block/fir_lignite_crate"
+    },
+    "crate=lignite,facing=south": {
+      "model": "landsoficaria:block/fir_lignite_crate",
+      "y": 180
+    },
+    "crate=lignite,facing=west": {
+      "model": "landsoficaria:block/fir_lignite_crate",
+      "y": 270
+    },
+    "crate=loam,facing=east": {
+      "model": "landsoficaria:block/fir_loam_crate",
+      "y": 90
+    },
+    "crate=loam,facing=north": {
+      "model": "landsoficaria:block/fir_loam_crate"
+    },
+    "crate=loam,facing=south": {
+      "model": "landsoficaria:block/fir_loam_crate",
+      "y": 180
+    },
+    "crate=loam,facing=west": {
+      "model": "landsoficaria:block/fir_loam_crate",
+      "y": 270
+    },
+    "crate=nether_wart,facing=east": {
+      "model": "landsoficaria:block/fir_nether_wart_crate",
+      "y": 90
+    },
+    "crate=nether_wart,facing=north": {
+      "model": "landsoficaria:block/fir_nether_wart_crate"
+    },
+    "crate=nether_wart,facing=south": {
+      "model": "landsoficaria:block/fir_nether_wart_crate",
+      "y": 180
+    },
+    "crate=nether_wart,facing=west": {
+      "model": "landsoficaria:block/fir_nether_wart_crate",
+      "y": 270
+    },
+    "crate=orichalcum,facing=east": {
+      "model": "landsoficaria:block/fir_orichalcum_crate",
+      "y": 90
+    },
+    "crate=orichalcum,facing=north": {
+      "model": "landsoficaria:block/fir_orichalcum_crate"
+    },
+    "crate=orichalcum,facing=south": {
+      "model": "landsoficaria:block/fir_orichalcum_crate",
+      "y": 180
+    },
+    "crate=orichalcum,facing=west": {
+      "model": "landsoficaria:block/fir_orichalcum_crate",
+      "y": 270
+    },
+    "crate=rot,facing=east": {
+      "model": "landsoficaria:block/fir_rot_crate",
+      "y": 90
+    },
+    "crate=rot,facing=north": {
+      "model": "landsoficaria:block/fir_rot_crate"
+    },
+    "crate=rot,facing=south": {
+      "model": "landsoficaria:block/fir_rot_crate",
+      "y": 180
+    },
+    "crate=rot,facing=west": {
+      "model": "landsoficaria:block/fir_rot_crate",
+      "y": 270
+    },
+    "crate=rotten_fruit,facing=east": {
+      "model": "landsoficaria:block/fir_rotten_fruit_crate",
+      "y": 90
+    },
+    "crate=rotten_fruit,facing=north": {
+      "model": "landsoficaria:block/fir_rotten_fruit_crate"
+    },
+    "crate=rotten_fruit,facing=south": {
+      "model": "landsoficaria:block/fir_rotten_fruit_crate",
+      "y": 180
+    },
+    "crate=rotten_fruit,facing=west": {
+      "model": "landsoficaria:block/fir_rotten_fruit_crate",
+      "y": 270
+    },
+    "crate=silksand,facing=east": {
+      "model": "landsoficaria:block/fir_silksand_crate",
+      "y": 90
+    },
+    "crate=silksand,facing=north": {
+      "model": "landsoficaria:block/fir_silksand_crate"
+    },
+    "crate=silksand,facing=south": {
+      "model": "landsoficaria:block/fir_silksand_crate",
+      "y": 180
+    },
+    "crate=silksand,facing=west": {
+      "model": "landsoficaria:block/fir_silksand_crate",
+      "y": 270
+    },
+    "crate=spelt,facing=east": {
+      "model": "landsoficaria:block/fir_spelt_crate",
+      "y": 90
+    },
+    "crate=spelt,facing=north": {
+      "model": "landsoficaria:block/fir_spelt_crate"
+    },
+    "crate=spelt,facing=south": {
+      "model": "landsoficaria:block/fir_spelt_crate",
+      "y": 180
+    },
+    "crate=spelt,facing=west": {
+      "model": "landsoficaria:block/fir_spelt_crate",
+      "y": 270
+    },
+    "crate=vegetable,facing=east": {
+      "model": "landsoficaria:block/fir_vegetable_crate",
+      "y": 90
+    },
+    "crate=vegetable,facing=north": {
+      "model": "landsoficaria:block/fir_vegetable_crate"
+    },
+    "crate=vegetable,facing=south": {
+      "model": "landsoficaria:block/fir_vegetable_crate",
+      "y": 180
+    },
+    "crate=vegetable,facing=west": {
+      "model": "landsoficaria:block/fir_vegetable_crate",
+      "y": 270
+    },
+    "crate=vine_reed,facing=east": {
+      "model": "landsoficaria:block/fir_vine_reed_crate",
+      "y": 90
+    },
+    "crate=vine_reed,facing=north": {
+      "model": "landsoficaria:block/fir_vine_reed_crate"
+    },
+    "crate=vine_reed,facing=south": {
+      "model": "landsoficaria:block/fir_vine_reed_crate",
+      "y": 180
+    },
+    "crate=vine_reed,facing=west": {
+      "model": "landsoficaria:block/fir_vine_reed_crate",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "landsoficaria:block/template_orichalcum_crate",
+  "textures": {
+    "log": "landsoficaria:block/laurel_log",
+    "orichalcum_block": "landsoficaria:block/orichalcum_block",
+    "particle": "landsoficaria:block/laurel_planks",
+    "planks": "landsoficaria:block/laurel_planks",
+    "stripped_log": "landsoficaria:block/stripped_laurel_log"
+  }
+}

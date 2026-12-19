@@ -1,0 +1,9 @@
+{
+  "parent": "landsoficaria:block/template_angled_crate",
+  "textures": {
+    "log": "landsoficaria:block/fir_log",
+    "particle": "landsoficaria:block/fir_planks",
+    "planks": "landsoficaria:block/fir_planks",
+    "stripped_log": "landsoficaria:block/stripped_fir_log"
+  }
+}

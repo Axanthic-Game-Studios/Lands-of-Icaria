@@ -529,6 +529,8 @@ public class IcariaEnglishLanguageProvider extends LanguageProvider {
 		this.add(IcariaBlocks.TAPPED_CYPRESS_BARREL.get(), "Tapped Cypress Barrel");
 		this.add(IcariaBlocks.TRIPLE_CYPRESS_BARREL_RACK.get(), "Triple Cypress Barrel Rack");
 		this.add(IcariaBlocks.CYPRESS_BATHTUB.get(), "Cypress Bathtub");
+		this.add(IcariaBlocks.CYPRESS_CRATE.get(), "Cypress Crate");
+		this.add(IcariaBlocks.ANGLED_CYPRESS_CRATE.get(), "Angled Cypress Crate");
 		this.add(IcariaBlocks.CYPRESS_TROUGH.get(), "Cypress Trough");
 		this.add(IcariaBlocks.CYPRESS_STOOL.get(), "Cypress Stool");
 		this.add(IcariaBlocks.CYPRESS_CHOPPING_BLOCK.get(), "Cypress Chopping Block");
@@ -595,6 +597,8 @@ public class IcariaEnglishLanguageProvider extends LanguageProvider {
 		this.add(IcariaBlocks.TAPPED_DROUGHTROOT_BARREL.get(), "Tapped Droughtroot Barrel");
 		this.add(IcariaBlocks.TRIPLE_DROUGHTROOT_BARREL_RACK.get(), "Triple Droughtroot Barrel Rack");
 		this.add(IcariaBlocks.DROUGHTROOT_BATHTUB.get(), "Droughtroot Bathtub");
+		this.add(IcariaBlocks.DROUGHTROOT_CRATE.get(), "Droughtroot Crate");
+		this.add(IcariaBlocks.ANGLED_DROUGHTROOT_CRATE.get(), "Angled Droughtroot Crate");
 		this.add(IcariaBlocks.DROUGHTROOT_TROUGH.get(), "Droughtroot Trough");
 		this.add(IcariaBlocks.DROUGHTROOT_STOOL.get(), "Droughtroot Stool");
 		this.add(IcariaBlocks.DROUGHTROOT_CHOPPING_BLOCK.get(), "Droughtroot Chopping Block");
@@ -661,6 +665,8 @@ public class IcariaEnglishLanguageProvider extends LanguageProvider {
 		this.add(IcariaBlocks.TAPPED_FIR_BARREL.get(), "Tapped Fir Barrel");
 		this.add(IcariaBlocks.TRIPLE_FIR_BARREL_RACK.get(), "Triple Fir Barrel Rack");
 		this.add(IcariaBlocks.FIR_BATHTUB.get(), "Fir Bathtub");
+		this.add(IcariaBlocks.FIR_CRATE.get(), "Fir Crate");
+		this.add(IcariaBlocks.ANGLED_FIR_CRATE.get(), "Angled Fir Crate");
 		this.add(IcariaBlocks.FIR_TROUGH.get(), "Fir Trough");
 		this.add(IcariaBlocks.FIR_STOOL.get(), "Fir Stool");
 		this.add(IcariaBlocks.FIR_CHOPPING_BLOCK.get(), "Fir Chopping Block");
@@ -727,6 +733,8 @@ public class IcariaEnglishLanguageProvider extends LanguageProvider {
 		this.add(IcariaBlocks.TAPPED_LAUREL_BARREL.get(), "Tapped Laurel Barrel");
 		this.add(IcariaBlocks.TRIPLE_LAUREL_BARREL_RACK.get(), "Triple Laurel Barrel Rack");
 		this.add(IcariaBlocks.LAUREL_BATHTUB.get(), "Laurel Bathtub");
+		this.add(IcariaBlocks.LAUREL_CRATE.get(), "Laurel Crate");
+		this.add(IcariaBlocks.ANGLED_LAUREL_CRATE.get(), "Angled Laurel Crate");
 		this.add(IcariaBlocks.LAUREL_TROUGH.get(), "Laurel Trough");
 		this.add(IcariaBlocks.LAUREL_STOOL.get(), "Laurel Stool");
 		this.add(IcariaBlocks.LAUREL_CHOPPING_BLOCK.get(), "Laurel Chopping Block");
@@ -793,6 +801,8 @@ public class IcariaEnglishLanguageProvider extends LanguageProvider {
 		this.add(IcariaBlocks.TAPPED_OLIVE_BARREL.get(), "Tapped Olive Barrel");
 		this.add(IcariaBlocks.TRIPLE_OLIVE_BARREL_RACK.get(), "Triple Olive Barrel Rack");
 		this.add(IcariaBlocks.OLIVE_BATHTUB.get(), "Olive Bathtub");
+		this.add(IcariaBlocks.OLIVE_CRATE.get(), "Olive Crate");
+		this.add(IcariaBlocks.ANGLED_OLIVE_CRATE.get(), "Angled Olive Crate");
 		this.add(IcariaBlocks.OLIVE_TROUGH.get(), "Olive Trough");
 		this.add(IcariaBlocks.OLIVE_STOOL.get(), "Olive Stool");
 		this.add(IcariaBlocks.OLIVE_CHOPPING_BLOCK.get(), "Olive Chopping Block");
@@ -859,6 +869,8 @@ public class IcariaEnglishLanguageProvider extends LanguageProvider {
 		this.add(IcariaBlocks.TAPPED_PLANE_BARREL.get(), "Tapped Plane Barrel");
 		this.add(IcariaBlocks.TRIPLE_PLANE_BARREL_RACK.get(), "Triple Plane Barrel Rack");
 		this.add(IcariaBlocks.PLANE_BATHTUB.get(), "Plane Bathtub");
+		this.add(IcariaBlocks.PLANE_CRATE.get(), "Plane Crate");
+		this.add(IcariaBlocks.ANGLED_PLANE_CRATE.get(), "Angled Plane Crate");
 		this.add(IcariaBlocks.PLANE_TROUGH.get(), "Plane Trough");
 		this.add(IcariaBlocks.PLANE_STOOL.get(), "Plane Stool");
 		this.add(IcariaBlocks.PLANE_CHOPPING_BLOCK.get(), "Plane Chopping Block");
@@ -925,6 +937,8 @@ public class IcariaEnglishLanguageProvider extends LanguageProvider {
 		this.add(IcariaBlocks.TAPPED_POPULUS_BARREL.get(), "Tapped Populus Barrel");
 		this.add(IcariaBlocks.TRIPLE_POPULUS_BARREL_RACK.get(), "Triple Populus Barrel Rack");
 		this.add(IcariaBlocks.POPULUS_BATHTUB.get(), "Populus Bathtub");
+		this.add(IcariaBlocks.POPULUS_CRATE.get(), "Populus Crate");
+		this.add(IcariaBlocks.ANGLED_POPULUS_CRATE.get(), "Angled Populus Crate");
 		this.add(IcariaBlocks.POPULUS_TROUGH.get(), "Populus Trough");
 		this.add(IcariaBlocks.POPULUS_STOOL.get(), "Populus Stool");
 		this.add(IcariaBlocks.POPULUS_CHOPPING_BLOCK.get(), "Populus Chopping Block");

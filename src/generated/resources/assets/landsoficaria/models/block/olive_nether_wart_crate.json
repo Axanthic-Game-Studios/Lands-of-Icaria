@@ -1,0 +1,10 @@
+{
+  "parent": "landsoficaria:block/template_nether_wart_crate",
+  "textures": {
+    "crate_food": "landsoficaria:block/crate_food",
+    "log": "landsoficaria:block/olive_log",
+    "particle": "landsoficaria:block/olive_planks",
+    "planks": "landsoficaria:block/olive_planks",
+    "stripped_log": "landsoficaria:block/stripped_olive_log"
+  }
+}
