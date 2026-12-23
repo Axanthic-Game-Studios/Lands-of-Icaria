@@ -47,12 +47,12 @@ import net.neoforged.neoforge.network.PacketDistributor;
 public class LootVaseBlock extends Block implements MediterraneanWaterloggedBlock {
 	public LootVaseBlock(Properties pProperties) {
 		super(pProperties);
-		this.registerDefaultState(this.getStateDefinition().any().setValue(IcariaBlockStateProperties.MEDITERRANEAN_WATERLOGGED, false).setValue(IcariaBlockStateProperties.VASE_VARIANT, 0).setValue(BlockStateProperties.WATERLOGGED, false));
+		this.registerDefaultState(this.getStateDefinition().any().setValue(IcariaBlockStateProperties.MEDITERRANEAN_WATERLOGGED, false).setValue(IcariaBlockStateProperties.LOOT_VASE_VARIANT, 0).setValue(BlockStateProperties.WATERLOGGED, false));
 	}
 
 	@Override
 	public void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> pBuilder) {
-		pBuilder.add(IcariaBlockStateProperties.MEDITERRANEAN_WATERLOGGED, IcariaBlockStateProperties.VASE_VARIANT, BlockStateProperties.WATERLOGGED);
+		pBuilder.add(IcariaBlockStateProperties.MEDITERRANEAN_WATERLOGGED, IcariaBlockStateProperties.LOOT_VASE_VARIANT, BlockStateProperties.WATERLOGGED);
 	}
 
 	@Override
@@ -83,7 +83,7 @@ public class LootVaseBlock extends Block implements MediterraneanWaterloggedBloc
 		var blockPos = pBlockPlaceContext.getClickedPos();
 		var fluid = pBlockPlaceContext.getLevel().getFluidState(blockPos).getType();
 		var randomSource = IcariaCommonHelper.getRandomSource(blockPos);
-		return this.defaultBlockState().setValue(IcariaBlockStateProperties.MEDITERRANEAN_WATERLOGGED, fluid == IcariaFluids.MEDITERRANEAN_WATER.get()).setValue(IcariaBlockStateProperties.VASE_VARIANT, randomSource.nextInt(10)).setValue(BlockStateProperties.WATERLOGGED, fluid == Fluids.WATER);
+		return this.defaultBlockState().setValue(IcariaBlockStateProperties.MEDITERRANEAN_WATERLOGGED, fluid == IcariaFluids.MEDITERRANEAN_WATER.get()).setValue(IcariaBlockStateProperties.LOOT_VASE_VARIANT, randomSource.nextInt(10)).setValue(BlockStateProperties.WATERLOGGED, fluid == Fluids.WATER);
 	}
 
 	@Override
@@ -122,7 +122,7 @@ public class LootVaseBlock extends Block implements MediterraneanWaterloggedBloc
 
 	@Override
 	public VoxelShape getShape(BlockState pBlockState, BlockGetter pBlockGetter, BlockPos pBlockPos, CollisionContext pCollisionContext) {
-		return switch (pBlockState.getValue(IcariaBlockStateProperties.VASE_VARIANT)) {
+		return switch (pBlockState.getValue(IcariaBlockStateProperties.LOOT_VASE_VARIANT)) {
 			case 0 -> LootVaseVoxelShapes.V0;
 			case 1 -> LootVaseVoxelShapes.V1;
 			case 2 -> LootVaseVoxelShapes.V2;

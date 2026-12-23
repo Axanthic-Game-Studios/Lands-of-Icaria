@@ -4013,7 +4013,7 @@ public class IcariaBlockStateProvider {
 
 	public static void lootVase(Block pBlock, BlockModelGenerators pBlockModelGenerators) {
 		pBlockModelGenerators.blockStateOutput.accept(MultiVariantGenerator.dispatch(pBlock)
-			.with(PropertyDispatch.initial(IcariaBlockStateProperties.VASE_VARIANT)
+			.with(PropertyDispatch.initial(IcariaBlockStateProperties.LOOT_VASE_VARIANT)
 				.select(0, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "0"))))
 				.select(1, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "1"))))
 				.select(2, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "2"))))
