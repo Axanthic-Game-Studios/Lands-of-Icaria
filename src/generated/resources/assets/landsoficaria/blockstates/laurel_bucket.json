@@ -1,18 +1,33 @@
 {
   "variants": {
-    "facing=east": {
-      "model": "landsoficaria:block/laurel_bucket",
+    "bucket_handle=down,facing=east": {
+      "model": "landsoficaria:block/laurel_bucket_handle_down",
       "y": 90
     },
-    "facing=north": {
-      "model": "landsoficaria:block/laurel_bucket"
+    "bucket_handle=down,facing=north": {
+      "model": "landsoficaria:block/laurel_bucket_handle_down"
     },
-    "facing=south": {
-      "model": "landsoficaria:block/laurel_bucket",
+    "bucket_handle=down,facing=south": {
+      "model": "landsoficaria:block/laurel_bucket_handle_down",
       "y": 180
     },
-    "facing=west": {
-      "model": "landsoficaria:block/laurel_bucket",
+    "bucket_handle=down,facing=west": {
+      "model": "landsoficaria:block/laurel_bucket_handle_down",
+      "y": 270
+    },
+    "bucket_handle=up,facing=east": {
+      "model": "landsoficaria:block/laurel_bucket_handle_up",
+      "y": 90
+    },
+    "bucket_handle=up,facing=north": {
+      "model": "landsoficaria:block/laurel_bucket_handle_up"
+    },
+    "bucket_handle=up,facing=south": {
+      "model": "landsoficaria:block/laurel_bucket_handle_up",
+      "y": 180
+    },
+    "bucket_handle=up,facing=west": {
+      "model": "landsoficaria:block/laurel_bucket_handle_up",
       "y": 270
     }
   }

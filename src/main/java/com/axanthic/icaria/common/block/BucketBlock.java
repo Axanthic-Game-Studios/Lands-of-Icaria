@@ -3,11 +3,13 @@ package com.axanthic.icaria.common.block;
 import com.axanthic.icaria.annotation.MethodsReturnNonnullByDefault;
 import com.axanthic.icaria.annotation.ParametersAreNonnullByDefault;
 import com.axanthic.icaria.common.entity.BucketBlockEntity;
+import com.axanthic.icaria.common.enums.BucketHandle;
 import com.axanthic.icaria.common.enums.Fill;
 import com.axanthic.icaria.common.helper.IcariaCommonHelper;
 import com.axanthic.icaria.common.registry.IcariaBlockStateProperties;
 import com.axanthic.icaria.common.registry.IcariaFluids;
 import com.axanthic.icaria.common.registry.IcariaItems;
+import com.axanthic.icaria.common.registry.IcariaSoundEvents;
 import com.axanthic.icaria.common.shapes.BucketVoxelShapes;
 
 import net.minecraft.core.BlockPos;
@@ -47,7 +49,7 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 public class BucketBlock extends Block implements EntityBlock, MediterraneanWaterloggedBlock {
 	public BucketBlock(Properties pProperties) {
 		super(pProperties);
-		this.registerDefaultState(this.getStateDefinition().any().setValue(IcariaBlockStateProperties.BUCKET_FILL, 0).setValue(IcariaBlockStateProperties.FILL, Fill.NONE).setValue(BlockStateProperties.HORIZONTAL_FACING, Direction.NORTH).setValue(IcariaBlockStateProperties.MEDITERRANEAN_WATERLOGGED, false).setValue(BlockStateProperties.WATERLOGGED, false));
+		this.registerDefaultState(this.getStateDefinition().any().setValue(IcariaBlockStateProperties.BUCKET_FILL, 0).setValue(IcariaBlockStateProperties.BUCKET_HANDLE, BucketHandle.DOWN).setValue(IcariaBlockStateProperties.FILL, Fill.NONE).setValue(BlockStateProperties.HORIZONTAL_FACING, Direction.NORTH).setValue(IcariaBlockStateProperties.MEDITERRANEAN_WATERLOGGED, false).setValue(BlockStateProperties.WATERLOGGED, false));
 	}
 
 	@Override
@@ -67,7 +69,7 @@ public class BucketBlock extends Block implements EntityBlock, MediterraneanWate
 
 	@Override
 	public void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> pBuilder) {
-		pBuilder.add(IcariaBlockStateProperties.BUCKET_FILL, IcariaBlockStateProperties.FILL, BlockStateProperties.HORIZONTAL_FACING, IcariaBlockStateProperties.MEDITERRANEAN_WATERLOGGED, BlockStateProperties.WATERLOGGED);
+		pBuilder.add(IcariaBlockStateProperties.BUCKET_FILL, IcariaBlockStateProperties.BUCKET_HANDLE, IcariaBlockStateProperties.FILL, BlockStateProperties.HORIZONTAL_FACING, IcariaBlockStateProperties.MEDITERRANEAN_WATERLOGGED, BlockStateProperties.WATERLOGGED);
 	}
 
 	@Override
@@ -115,7 +117,7 @@ public class BucketBlock extends Block implements EntityBlock, MediterraneanWate
 		} else if (pBlockState.getValue(IcariaBlockStateProperties.FILL) == Fill.MEDITERRANEAN_WATER) {
 			return this.mediterraneanWater(pBlockPos, pBlockState, pInteractionHand, pItemStack, pLevel, pPlayer);
 		} else {
-			return InteractionResult.FAIL;
+			return InteractionResult.TRY_WITH_EMPTY_HAND;
 		}
 	}
 
@@ -145,7 +147,7 @@ public class BucketBlock extends Block implements EntityBlock, MediterraneanWate
 			pPlayer.awardStat(Stats.ITEM_USED.get(Items.POTION));
 			return InteractionResult.SUCCESS;
 		} else {
-			return InteractionResult.FAIL;
+			return InteractionResult.TRY_WITH_EMPTY_HAND;
 		}
 	}
 
@@ -157,7 +159,7 @@ public class BucketBlock extends Block implements EntityBlock, MediterraneanWate
 			pPlayer.awardStat(Stats.ITEM_USED.get(Items.BUCKET));
 			return InteractionResult.SUCCESS;
 		} else {
-			return InteractionResult.FAIL;
+			return InteractionResult.TRY_WITH_EMPTY_HAND;
 		}
 	}
 
@@ -187,7 +189,7 @@ public class BucketBlock extends Block implements EntityBlock, MediterraneanWate
 			pPlayer.awardStat(Stats.ITEM_USED.get(Items.GLASS_BOTTLE));
 			return InteractionResult.SUCCESS;
 		} else {
-			return InteractionResult.FAIL;
+			return InteractionResult.TRY_WITH_EMPTY_HAND;
 		}
 	}
 
@@ -199,18 +201,61 @@ public class BucketBlock extends Block implements EntityBlock, MediterraneanWate
 			pPlayer.awardStat(Stats.ITEM_USED.get(Items.BUCKET));
 			return InteractionResult.SUCCESS;
 		} else {
-			return InteractionResult.FAIL;
+			return InteractionResult.TRY_WITH_EMPTY_HAND;
+		}
+	}
+
+	@Override
+	public InteractionResult useWithoutItem(BlockState pBlockState, Level pLevel, BlockPos pBlockPos, Player pPlayer, BlockHitResult pBlockHitResult) {
+		if (pBlockState.getValue(IcariaBlockStateProperties.BUCKET_HANDLE) == BucketHandle.DOWN) {
+			pLevel.playSound(null, pBlockPos, IcariaSoundEvents.BUCKET_HANDLE, SoundSource.BLOCKS);
+			pLevel.setBlockAndUpdate(pBlockPos, pBlockState.setValue(IcariaBlockStateProperties.BUCKET_HANDLE, BucketHandle.UP));
+			return InteractionResult.SUCCESS;
+		} else if (pBlockState.getValue(IcariaBlockStateProperties.BUCKET_HANDLE) == BucketHandle.UP) {
+			pLevel.playSound(null, pBlockPos, IcariaSoundEvents.BUCKET_HANDLE, SoundSource.BLOCKS);
+			pLevel.setBlockAndUpdate(pBlockPos, pBlockState.setValue(IcariaBlockStateProperties.BUCKET_HANDLE, BucketHandle.DOWN));
+			return InteractionResult.SUCCESS;
+		} else {
+			return InteractionResult.PASS;
 		}
 	}
 
 	@Override
 	public VoxelShape getShape(BlockState pBlockState, BlockGetter pBlockGetter, BlockPos pBlockPos, CollisionContext pCollisionContext) {
 		return switch (pBlockState.getValue(BlockStateProperties.HORIZONTAL_FACING)) {
-			case NORTH -> BucketVoxelShapes.NORTH;
-			case EAST -> BucketVoxelShapes.EAST;
-			case SOUTH -> BucketVoxelShapes.SOUTH;
-			case WEST -> BucketVoxelShapes.WEST;
+			case NORTH -> this.getNorth(pBlockState);
+			case EAST -> this.getEast(pBlockState);
+			case SOUTH -> this.getSouth(pBlockState);
+			case WEST -> this.getWest(pBlockState);
 			default -> Shapes.block();
+		};
+	}
+
+	public VoxelShape getNorth(BlockState pBlockState) {
+		return switch (pBlockState.getValue(IcariaBlockStateProperties.BUCKET_HANDLE)) {
+			case DOWN -> BucketVoxelShapes.HANDLE_DOWN_NORTH;
+			case UP -> BucketVoxelShapes.HANDLE_UP_NORTH;
+		};
+	}
+
+	public VoxelShape getEast(BlockState pBlockState) {
+		return switch (pBlockState.getValue(IcariaBlockStateProperties.BUCKET_HANDLE)) {
+			case DOWN -> BucketVoxelShapes.HANDLE_DOWN_EAST;
+			case UP -> BucketVoxelShapes.HANDLE_UP_EAST;
+		};
+	}
+
+	public VoxelShape getSouth(BlockState pBlockState) {
+		return switch (pBlockState.getValue(IcariaBlockStateProperties.BUCKET_HANDLE)) {
+			case DOWN -> BucketVoxelShapes.HANDLE_DOWN_SOUTH;
+			case UP -> BucketVoxelShapes.HANDLE_UP_SOUTH;
+		};
+	}
+
+	public VoxelShape getWest(BlockState pBlockState) {
+		return switch (pBlockState.getValue(IcariaBlockStateProperties.BUCKET_HANDLE)) {
+			case DOWN -> BucketVoxelShapes.HANDLE_DOWN_WEST;
+			case UP -> BucketVoxelShapes.HANDLE_UP_WEST;
 		};
 	}
 }

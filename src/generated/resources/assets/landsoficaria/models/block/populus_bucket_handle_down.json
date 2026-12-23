@@ -1,5 +1,5 @@
 {
-  "parent": "landsoficaria:block/template_bucket",
+  "parent": "landsoficaria:block/template_bucket_handle_down",
   "textures": {
     "particle": "landsoficaria:block/populus_planks",
     "planks": "landsoficaria:block/populus_planks",

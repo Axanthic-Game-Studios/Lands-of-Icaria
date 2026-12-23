@@ -8,6 +8,14 @@
     ],
     "subtitle": "subtitle.landsoficaria.barrel.break"
   },
+  "block.bucket.handle": {
+    "sounds": [
+      "landsoficaria:block/bucket/handle_00",
+      "landsoficaria:block/bucket/handle_01",
+      "landsoficaria:block/bucket/handle_02"
+    ],
+    "subtitle": "subtitle.landsoficaria.bucket.handle"
+  },
   "block.cookie_jar.fill": {
     "sounds": [
       {

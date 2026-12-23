@@ -10,6 +10,7 @@ import net.minecraft.sounds.SoundEvent;
 
 public class IcariaSoundEvents {
 	public static final SoundEvent BARREL_BREAK = SoundEvent.createVariableRangeEvent(IcariaIdentifiers.BARREL_BREAK);
+	public static final SoundEvent BUCKET_HANDLE = SoundEvent.createVariableRangeEvent(IcariaIdentifiers.BUCKET_HANDLE);
 	public static final SoundEvent COOKIE_JAR_FILL = SoundEvent.createVariableRangeEvent(IcariaIdentifiers.COOKIE_JAR_FILL);
 	public static final SoundEvent GRINDER_GRIND = SoundEvent.createVariableRangeEvent(IcariaIdentifiers.GRINDER_GRIND);
 	public static final SoundEvent HUTCH_FILL = SoundEvent.createVariableRangeEvent(IcariaIdentifiers.HUTCH_FILL);

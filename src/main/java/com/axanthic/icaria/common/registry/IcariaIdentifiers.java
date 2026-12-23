@@ -263,6 +263,7 @@ public class IcariaIdentifiers {
 	// SOUND
 
 	public static final Identifier BARREL_BREAK = Identifier.fromNamespaceAndPath(IcariaIds.ID, "block.barrel.break");
+	public static final Identifier BUCKET_HANDLE = Identifier.fromNamespaceAndPath(IcariaIds.ID, "block.bucket.handle");
 	public static final Identifier COOKIE_JAR_FILL = Identifier.fromNamespaceAndPath(IcariaIds.ID, "block.cookie_jar.fill");
 	public static final Identifier GRINDER_GRIND = Identifier.fromNamespaceAndPath(IcariaIds.ID, "block.grinder.grind");
 	public static final Identifier HUTCH_FILL = Identifier.fromNamespaceAndPath(IcariaIds.ID, "block.hutch.fill");

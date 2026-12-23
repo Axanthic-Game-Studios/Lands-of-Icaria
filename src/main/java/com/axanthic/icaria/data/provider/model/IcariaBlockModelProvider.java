@@ -2261,8 +2261,14 @@ public class IcariaBlockModelProvider {
 	}
 
 	public static void bucket(Block pBlock, BlockModelGenerators pBlockModelGenerators) {
-		ExtendedModelTemplateBuilder.builder().parent(IcariaModelProvider.blockFile(IcariaIds.ID, "template_bucket")).build()
-			.create(IcariaModelProvider.blockFile(pBlock), new TextureMapping()
+		ExtendedModelTemplateBuilder.builder().parent(IcariaModelProvider.blockFile(IcariaIds.ID, "template_bucket_handle_down")).build()
+			.create(IcariaModelProvider.blockFile(pBlock, "handle_down"), new TextureMapping()
+				.putForced(IcariaTextureSlots.PLANKS, new Material(IcariaModelProvider.blockFile(pBlock, "bucket", "planks")))
+				.putForced(IcariaTextureSlots.SMOOTH_LOG, new Material(IcariaModelProvider.blockFile("smooth", pBlock, "bucket", "log")))
+				.putForced(IcariaTextureSlots.SMOOTH_SIDEROS_BLOCK, new Material(IcariaModelProvider.blockFile(IcariaIds.ID, "smooth_sideros_block")))
+				.putForced(IcariaTextureSlots.PARTICLE, new Material(IcariaModelProvider.blockFile(pBlock, "bucket", "planks"))), pBlockModelGenerators.modelOutput);
+		ExtendedModelTemplateBuilder.builder().parent(IcariaModelProvider.blockFile(IcariaIds.ID, "template_bucket_handle_up")).build()
+			.create(IcariaModelProvider.blockFile(pBlock, "handle_up"), new TextureMapping()
 				.putForced(IcariaTextureSlots.PLANKS, new Material(IcariaModelProvider.blockFile(pBlock, "bucket", "planks")))
 				.putForced(IcariaTextureSlots.SMOOTH_LOG, new Material(IcariaModelProvider.blockFile("smooth", pBlock, "bucket", "log")))
 				.putForced(IcariaTextureSlots.SMOOTH_SIDEROS_BLOCK, new Material(IcariaModelProvider.blockFile(IcariaIds.ID, "smooth_sideros_block")))
@@ -6937,7 +6943,8 @@ public class IcariaBlockModelProvider {
 	}
 
 	public static void bucketModel(BlockModelGenerators pBlockModelGenerators) {
-		BucketModel.template().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_bucket"), new TextureMapping(), pBlockModelGenerators.modelOutput);
+		BucketModel.handleDown().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_bucket_handle_down"), new TextureMapping(), pBlockModelGenerators.modelOutput);
+		BucketModel.handleUp().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_bucket_handle_up"), new TextureMapping(), pBlockModelGenerators.modelOutput);
 	}
 
 	public static void cakeModel(BlockModelGenerators pBlockModelGenerators) {

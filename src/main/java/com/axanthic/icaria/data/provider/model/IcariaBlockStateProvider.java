@@ -31,6 +31,7 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.block(pBlockModelGenerators);
 		IcariaBlockStateProvider.bloomyVine(pBlockModelGenerators);
 		IcariaBlockStateProvider.brushyVine(pBlockModelGenerators);
+		IcariaBlockStateProvider.bucket(pBlockModelGenerators);
 		IcariaBlockStateProvider.button(pBlockModelGenerators);
 		IcariaBlockStateProvider.cake(pBlockModelGenerators);
 		IcariaBlockStateProvider.cardonCactus(pBlockModelGenerators);
@@ -484,6 +485,16 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.brushyVine(IcariaBlocks.BRUSHY_VINE.get(), pBlockModelGenerators);
 	}
 
+	public static void bucket(BlockModelGenerators pBlockModelGenerators) {
+		IcariaBlockStateProvider.bucket(IcariaBlocks.CYPRESS_BUCKET.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.bucket(IcariaBlocks.DROUGHTROOT_BUCKET.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.bucket(IcariaBlocks.FIR_BUCKET.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.bucket(IcariaBlocks.LAUREL_BUCKET.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.bucket(IcariaBlocks.OLIVE_BUCKET.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.bucket(IcariaBlocks.PLANE_BUCKET.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.bucket(IcariaBlocks.POPULUS_BUCKET.get(), pBlockModelGenerators);
+	}
+
 	public static void button(BlockModelGenerators pBlockModelGenerators) {
 		IcariaBlockStateProvider.button(IcariaBlocks.CYPRESS_BUTTON.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.button(IcariaBlocks.DROUGHTROOT_BUTTON.get(), pBlockModelGenerators);
@@ -691,7 +702,6 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.ANGLED_CYPRESS_CRATE.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.CYPRESS_TROUGH.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.CYPRESS_MUG.get(), pBlockModelGenerators);
-		IcariaBlockStateProvider.horizontal1(IcariaBlocks.CYPRESS_BUCKET.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.CYPRESS_CUTTING_BOARD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.CYPRESS_HERB_HOLDER.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.CYPRESS_PAN_HOLDER.get(), pBlockModelGenerators);
@@ -712,7 +722,6 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.ANGLED_DROUGHTROOT_CRATE.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.DROUGHTROOT_TROUGH.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.DROUGHTROOT_MUG.get(), pBlockModelGenerators);
-		IcariaBlockStateProvider.horizontal1(IcariaBlocks.DROUGHTROOT_BUCKET.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.DROUGHTROOT_CUTTING_BOARD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.DROUGHTROOT_HERB_HOLDER.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.DROUGHTROOT_PAN_HOLDER.get(), pBlockModelGenerators);
@@ -733,7 +742,6 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.ANGLED_FIR_CRATE.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.FIR_TROUGH.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.FIR_MUG.get(), pBlockModelGenerators);
-		IcariaBlockStateProvider.horizontal1(IcariaBlocks.FIR_BUCKET.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.FIR_CUTTING_BOARD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.FIR_HERB_HOLDER.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.FIR_PAN_HOLDER.get(), pBlockModelGenerators);
@@ -754,7 +762,6 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.ANGLED_LAUREL_CRATE.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.LAUREL_TROUGH.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.LAUREL_MUG.get(), pBlockModelGenerators);
-		IcariaBlockStateProvider.horizontal1(IcariaBlocks.LAUREL_BUCKET.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.LAUREL_CUTTING_BOARD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.LAUREL_HERB_HOLDER.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.LAUREL_PAN_HOLDER.get(), pBlockModelGenerators);
@@ -775,7 +782,6 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.ANGLED_OLIVE_CRATE.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.OLIVE_TROUGH.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.OLIVE_MUG.get(), pBlockModelGenerators);
-		IcariaBlockStateProvider.horizontal1(IcariaBlocks.OLIVE_BUCKET.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.OLIVE_CUTTING_BOARD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.OLIVE_HERB_HOLDER.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.OLIVE_PAN_HOLDER.get(), pBlockModelGenerators);
@@ -796,7 +802,6 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.ANGLED_PLANE_CRATE.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.PLANE_TROUGH.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.PLANE_MUG.get(), pBlockModelGenerators);
-		IcariaBlockStateProvider.horizontal1(IcariaBlocks.PLANE_BUCKET.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.PLANE_CUTTING_BOARD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.PLANE_HERB_HOLDER.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.PLANE_PAN_HOLDER.get(), pBlockModelGenerators);
@@ -817,7 +822,6 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.ANGLED_POPULUS_CRATE.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.POPULUS_TROUGH.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.POPULUS_MUG.get(), pBlockModelGenerators);
-		IcariaBlockStateProvider.horizontal1(IcariaBlocks.POPULUS_BUCKET.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.POPULUS_CUTTING_BOARD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.POPULUS_HERB_HOLDER.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.POPULUS_PAN_HOLDER.get(), pBlockModelGenerators);
@@ -2432,6 +2436,21 @@ public class IcariaBlockStateProvider {
 
 	public static void block(Block pBlock, BlockModelGenerators pBlockModelGenerators) {
 		pBlockModelGenerators.blockStateOutput.accept(MultiVariantGenerator.dispatch(pBlock, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock)))));
+	}
+
+	public static void bucket(Block pBlock, BlockModelGenerators pBlockModelGenerators) {
+		pBlockModelGenerators.blockStateOutput.accept(MultiVariantGenerator.dispatch(pBlock)
+			.with(PropertyDispatch.initial(BlockStateProperties.HORIZONTAL_FACING, IcariaBlockStateProperties.BUCKET_HANDLE)
+				.select(Direction.NORTH, BucketHandle.DOWN, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "handle_down"))))
+				.select(Direction.NORTH, BucketHandle.UP, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "handle_up"))))
+				.select(Direction.EAST, BucketHandle.DOWN, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "handle_down")).with(BlockModelGenerators.Y_ROT_90)))
+				.select(Direction.EAST, BucketHandle.UP, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "handle_up")).with(BlockModelGenerators.Y_ROT_90)))
+				.select(Direction.SOUTH, BucketHandle.DOWN, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "handle_down")).with(BlockModelGenerators.Y_ROT_180)))
+				.select(Direction.SOUTH, BucketHandle.UP, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "handle_up")).with(BlockModelGenerators.Y_ROT_180)))
+				.select(Direction.WEST, BucketHandle.DOWN, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "handle_down")).with(BlockModelGenerators.Y_ROT_270)))
+				.select(Direction.WEST, BucketHandle.UP, BlockModelGenerators.variants(BlockModelGenerators.plainModel(IcariaModelProvider.blockFile(pBlock, "handle_up")).with(BlockModelGenerators.Y_ROT_270)))
+			)
+		);
 	}
 
 	public static void button(Block pBlock, BlockModelGenerators pBlockModelGenerators) {

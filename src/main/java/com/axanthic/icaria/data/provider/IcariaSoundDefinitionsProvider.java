@@ -30,6 +30,7 @@ public class IcariaSoundDefinitionsProvider extends SoundDefinitionsProvider {
 	@Override
 	public void registerSounds() {
 		this.register(IcariaSoundEvents.BARREL_BREAK, "block", "barrel", "break", 4);
+		this.register(IcariaSoundEvents.BUCKET_HANDLE, "block", "bucket", "handle", 3);
 		this.register(IcariaSoundEvents.COOKIE_JAR_FILL, SoundEvents.DECORATED_POT_INSERT, "cookie_jar", "fill");
 		this.register(IcariaSoundEvents.GRINDER_GRIND, "block", "grinder", "grind", 31);
 		this.register(IcariaSoundEvents.HUTCH_FILL, SoundEvents.ITEM_FRAME_ADD_ITEM, "hutch", "fill");

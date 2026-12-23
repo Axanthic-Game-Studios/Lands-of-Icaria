@@ -1,0 +1,9 @@
+{
+  "parent": "landsoficaria:block/template_bucket_handle_down",
+  "textures": {
+    "particle": "landsoficaria:block/plane_planks",
+    "planks": "landsoficaria:block/plane_planks",
+    "smooth_log": "landsoficaria:block/smooth_plane_log",
+    "smooth_sideros_block": "landsoficaria:block/smooth_sideros_block"
+  }
+}

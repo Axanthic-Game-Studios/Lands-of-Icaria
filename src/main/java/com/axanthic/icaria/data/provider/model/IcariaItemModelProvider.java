@@ -867,7 +867,7 @@ public class IcariaItemModelProvider {
 		IcariaItemModelProvider.parent(IcariaItems.ANGLED_CYPRESS_CRATE.get(), pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.CYPRESS_TROUGH.get(), pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.CYPRESS_MUG.get(), pItemModelGenerators);
-		IcariaItemModelProvider.parent(IcariaItems.CYPRESS_BUCKET.get(), pItemModelGenerators);
+		IcariaItemModelProvider.parent(IcariaItems.CYPRESS_BUCKET.get(), "handle_down", pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.CYPRESS_STOOL.get(), pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.CYPRESS_CHOPPING_BLOCK.get(), "0", pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.CYPRESS_CUTTING_BOARD.get(), pItemModelGenerators);
@@ -929,7 +929,7 @@ public class IcariaItemModelProvider {
 		IcariaItemModelProvider.parent(IcariaItems.ANGLED_DROUGHTROOT_CRATE.get(), pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.DROUGHTROOT_TROUGH.get(), pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.DROUGHTROOT_MUG.get(), pItemModelGenerators);
-		IcariaItemModelProvider.parent(IcariaItems.DROUGHTROOT_BUCKET.get(), pItemModelGenerators);
+		IcariaItemModelProvider.parent(IcariaItems.DROUGHTROOT_BUCKET.get(), "handle_down", pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.DROUGHTROOT_STOOL.get(), pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.DROUGHTROOT_CHOPPING_BLOCK.get(), "0", pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.DROUGHTROOT_CUTTING_BOARD.get(), pItemModelGenerators);
@@ -991,7 +991,7 @@ public class IcariaItemModelProvider {
 		IcariaItemModelProvider.parent(IcariaItems.ANGLED_FIR_CRATE.get(), pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.FIR_TROUGH.get(), pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.FIR_MUG.get(), pItemModelGenerators);
-		IcariaItemModelProvider.parent(IcariaItems.FIR_BUCKET.get(), pItemModelGenerators);
+		IcariaItemModelProvider.parent(IcariaItems.FIR_BUCKET.get(), "handle_down", pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.FIR_STOOL.get(), pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.FIR_CHOPPING_BLOCK.get(), "0", pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.FIR_CUTTING_BOARD.get(), pItemModelGenerators);
@@ -1053,7 +1053,7 @@ public class IcariaItemModelProvider {
 		IcariaItemModelProvider.parent(IcariaItems.ANGLED_LAUREL_CRATE.get(), pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.LAUREL_TROUGH.get(), pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.LAUREL_MUG.get(), pItemModelGenerators);
-		IcariaItemModelProvider.parent(IcariaItems.LAUREL_BUCKET.get(), pItemModelGenerators);
+		IcariaItemModelProvider.parent(IcariaItems.LAUREL_BUCKET.get(), "handle_down", pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.LAUREL_STOOL.get(), pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.LAUREL_CHOPPING_BLOCK.get(), "0", pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.LAUREL_CUTTING_BOARD.get(), pItemModelGenerators);
@@ -1115,7 +1115,7 @@ public class IcariaItemModelProvider {
 		IcariaItemModelProvider.parent(IcariaItems.ANGLED_OLIVE_CRATE.get(), pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.OLIVE_TROUGH.get(), pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.OLIVE_MUG.get(), pItemModelGenerators);
-		IcariaItemModelProvider.parent(IcariaItems.OLIVE_BUCKET.get(), pItemModelGenerators);
+		IcariaItemModelProvider.parent(IcariaItems.OLIVE_BUCKET.get(), "handle_down", pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.OLIVE_STOOL.get(), pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.OLIVE_CHOPPING_BLOCK.get(), "0", pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.OLIVE_CUTTING_BOARD.get(), pItemModelGenerators);
@@ -1177,7 +1177,7 @@ public class IcariaItemModelProvider {
 		IcariaItemModelProvider.parent(IcariaItems.ANGLED_PLANE_CRATE.get(), pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.PLANE_TROUGH.get(), pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.PLANE_MUG.get(), pItemModelGenerators);
-		IcariaItemModelProvider.parent(IcariaItems.PLANE_BUCKET.get(), pItemModelGenerators);
+		IcariaItemModelProvider.parent(IcariaItems.PLANE_BUCKET.get(), "handle_down", pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.PLANE_STOOL.get(), pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.PLANE_CHOPPING_BLOCK.get(), "0", pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.PLANE_CUTTING_BOARD.get(), pItemModelGenerators);
@@ -1239,7 +1239,7 @@ public class IcariaItemModelProvider {
 		IcariaItemModelProvider.parent(IcariaItems.ANGLED_POPULUS_CRATE.get(), pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.POPULUS_TROUGH.get(), pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.POPULUS_MUG.get(), pItemModelGenerators);
-		IcariaItemModelProvider.parent(IcariaItems.POPULUS_BUCKET.get(), pItemModelGenerators);
+		IcariaItemModelProvider.parent(IcariaItems.POPULUS_BUCKET.get(), "handle_down", pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.POPULUS_STOOL.get(), pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.POPULUS_CHOPPING_BLOCK.get(), "0", pItemModelGenerators);
 		IcariaItemModelProvider.parent(IcariaItems.POPULUS_CUTTING_BOARD.get(), pItemModelGenerators);

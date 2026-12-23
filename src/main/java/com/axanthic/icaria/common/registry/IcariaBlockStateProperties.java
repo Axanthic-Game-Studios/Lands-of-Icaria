@@ -36,6 +36,7 @@ public class IcariaBlockStateProperties {
 	public static final BooleanProperty LABEL_UP = BooleanProperty.create("label_up");
 	public static final BooleanProperty LABEL_DOWN = BooleanProperty.create("label_down");
 
+	public static final EnumProperty<BucketHandle> BUCKET_HANDLE = EnumProperty.create("bucket_handle", BucketHandle.class);
 	public static final EnumProperty<Candle> CANDLE = EnumProperty.create("candle", Candle.class);
 	public static final EnumProperty<Chessboard> CHESSBOARD = EnumProperty.create("chessboard", Chessboard.class);
 	public static final EnumProperty<Crate> CRATE = EnumProperty.create("crate", Crate.class);
