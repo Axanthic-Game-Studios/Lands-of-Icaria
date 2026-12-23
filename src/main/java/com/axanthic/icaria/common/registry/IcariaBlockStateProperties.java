@@ -65,6 +65,7 @@ public class IcariaBlockStateProperties {
 
 	public static final IntegerProperty AMPHORA_AMOUNT = IntegerProperty.create("amphora_amount", 1, 3);
 	public static final IntegerProperty BATHTUB_FILL = IntegerProperty.create("bathtub_fill", 0, 12);
+	public static final IntegerProperty BUCKET_FILL = IntegerProperty.create("bucket_fill", 0, 3);
 	public static final IntegerProperty CAKE_BITE = IntegerProperty.create("cake_bite", 0, 3);
 	public static final IntegerProperty CANDLE_AMOUNT = IntegerProperty.create("candle_amount", 0, 4);
 	public static final IntegerProperty CHOPPING_BLOCK_VARIANT = IntegerProperty.create("chopping_block_variant", 0, 3);

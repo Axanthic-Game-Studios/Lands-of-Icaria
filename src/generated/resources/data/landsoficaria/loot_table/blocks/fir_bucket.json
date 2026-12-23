@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "landsoficaria:fir_bucket"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "landsoficaria:blocks/fir_bucket"
+}

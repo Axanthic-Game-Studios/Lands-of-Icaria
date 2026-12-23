@@ -3,6 +3,7 @@ Additions
 - Amphora Block dropping Fermented Fish and Fermented Snull Cream Loot
 - Bathtub Blocks for each Wood Type
 - Bone Ladder and Rotten Bone Ladder Blocks
+- Bucket Blocks for each Wood Type
 - Checkers and Chess Blocks
 - Chimney Blocks
 - Chopping Blocks for each Wood Type
@@ -11,7 +12,7 @@ Additions
 - Candle, Flower Pot, Mortar, Pot, Basin and Raised Basin Countertop Blocks for each Wood Type
 - Cupboard Blocks, Broken Cupboard Blocks and Cupboard Blocks with Dishes, Flasks, Pots and a Vase for each Wood Type
 - Cutting Board Blocks for each Wood Type
-- Crate Block and Angled Crate Block for each Wood Type
+- Crate Block and Angled Crate Blocks for each Wood Type
 - Fireplace Blocks
 - Firewood and Firewood Wedge Blocks for each Wood Type
 - Flask Block

@@ -501,6 +501,7 @@ public class IcariaBlockItemIds {
 	public static final BlockItemId CYPRESS_CRATE = IcariaBlockItemIds.create("cypress_crate");
 	public static final BlockItemId ANGLED_CYPRESS_CRATE = IcariaBlockItemIds.create("angled_cypress_crate");
 	public static final BlockItemId CYPRESS_TROUGH = IcariaBlockItemIds.create("cypress_trough");
+	public static final BlockItemId CYPRESS_BUCKET = IcariaBlockItemIds.create("cypress_bucket");
 	public static final BlockItemId CYPRESS_STOOL = IcariaBlockItemIds.create("cypress_stool");
 	public static final BlockItemId CYPRESS_CHOPPING_BLOCK = IcariaBlockItemIds.create("cypress_chopping_block");
 	public static final BlockItemId CYPRESS_CUTTING_BOARD = IcariaBlockItemIds.create("cypress_cutting_board");
@@ -567,6 +568,7 @@ public class IcariaBlockItemIds {
 	public static final BlockItemId DROUGHTROOT_CRATE = IcariaBlockItemIds.create("droughtroot_crate");
 	public static final BlockItemId ANGLED_DROUGHTROOT_CRATE = IcariaBlockItemIds.create("angled_droughtroot_crate");
 	public static final BlockItemId DROUGHTROOT_TROUGH = IcariaBlockItemIds.create("droughtroot_trough");
+	public static final BlockItemId DROUGHTROOT_BUCKET = IcariaBlockItemIds.create("droughtroot_bucket");
 	public static final BlockItemId DROUGHTROOT_STOOL = IcariaBlockItemIds.create("droughtroot_stool");
 	public static final BlockItemId DROUGHTROOT_CHOPPING_BLOCK = IcariaBlockItemIds.create("droughtroot_chopping_block");
 	public static final BlockItemId DROUGHTROOT_CUTTING_BOARD = IcariaBlockItemIds.create("droughtroot_cutting_board");
@@ -633,6 +635,7 @@ public class IcariaBlockItemIds {
 	public static final BlockItemId FIR_CRATE = IcariaBlockItemIds.create("fir_crate");
 	public static final BlockItemId ANGLED_FIR_CRATE = IcariaBlockItemIds.create("angled_fir_crate");
 	public static final BlockItemId FIR_TROUGH = IcariaBlockItemIds.create("fir_trough");
+	public static final BlockItemId FIR_BUCKET = IcariaBlockItemIds.create("fir_bucket");
 	public static final BlockItemId FIR_STOOL = IcariaBlockItemIds.create("fir_stool");
 	public static final BlockItemId FIR_CHOPPING_BLOCK = IcariaBlockItemIds.create("fir_chopping_block");
 	public static final BlockItemId FIR_CUTTING_BOARD = IcariaBlockItemIds.create("fir_cutting_board");
@@ -699,6 +702,7 @@ public class IcariaBlockItemIds {
 	public static final BlockItemId LAUREL_CRATE = IcariaBlockItemIds.create("laurel_crate");
 	public static final BlockItemId ANGLED_LAUREL_CRATE = IcariaBlockItemIds.create("angled_laurel_crate");
 	public static final BlockItemId LAUREL_TROUGH = IcariaBlockItemIds.create("laurel_trough");
+	public static final BlockItemId LAUREL_BUCKET = IcariaBlockItemIds.create("laurel_bucket");
 	public static final BlockItemId LAUREL_STOOL = IcariaBlockItemIds.create("laurel_stool");
 	public static final BlockItemId LAUREL_CHOPPING_BLOCK = IcariaBlockItemIds.create("laurel_chopping_block");
 	public static final BlockItemId LAUREL_CUTTING_BOARD = IcariaBlockItemIds.create("laurel_cutting_board");
@@ -765,6 +769,7 @@ public class IcariaBlockItemIds {
 	public static final BlockItemId OLIVE_CRATE = IcariaBlockItemIds.create("olive_crate");
 	public static final BlockItemId ANGLED_OLIVE_CRATE = IcariaBlockItemIds.create("angled_olive_crate");
 	public static final BlockItemId OLIVE_TROUGH = IcariaBlockItemIds.create("olive_trough");
+	public static final BlockItemId OLIVE_BUCKET = IcariaBlockItemIds.create("olive_bucket");
 	public static final BlockItemId OLIVE_STOOL = IcariaBlockItemIds.create("olive_stool");
 	public static final BlockItemId OLIVE_CHOPPING_BLOCK = IcariaBlockItemIds.create("olive_chopping_block");
 	public static final BlockItemId OLIVE_CUTTING_BOARD = IcariaBlockItemIds.create("olive_cutting_board");
@@ -831,6 +836,7 @@ public class IcariaBlockItemIds {
 	public static final BlockItemId PLANE_CRATE = IcariaBlockItemIds.create("plane_crate");
 	public static final BlockItemId ANGLED_PLANE_CRATE = IcariaBlockItemIds.create("angled_plane_crate");
 	public static final BlockItemId PLANE_TROUGH = IcariaBlockItemIds.create("plane_trough");
+	public static final BlockItemId PLANE_BUCKET = IcariaBlockItemIds.create("plane_bucket");
 	public static final BlockItemId PLANE_STOOL = IcariaBlockItemIds.create("plane_stool");
 	public static final BlockItemId PLANE_CHOPPING_BLOCK = IcariaBlockItemIds.create("plane_chopping_block");
 	public static final BlockItemId PLANE_CUTTING_BOARD = IcariaBlockItemIds.create("plane_cutting_board");
@@ -897,6 +903,7 @@ public class IcariaBlockItemIds {
 	public static final BlockItemId POPULUS_CRATE = IcariaBlockItemIds.create("populus_crate");
 	public static final BlockItemId ANGLED_POPULUS_CRATE = IcariaBlockItemIds.create("angled_populus_crate");
 	public static final BlockItemId POPULUS_TROUGH = IcariaBlockItemIds.create("populus_trough");
+	public static final BlockItemId POPULUS_BUCKET = IcariaBlockItemIds.create("populus_bucket");
 	public static final BlockItemId POPULUS_STOOL = IcariaBlockItemIds.create("populus_stool");
 	public static final BlockItemId POPULUS_CHOPPING_BLOCK = IcariaBlockItemIds.create("populus_chopping_block");
 	public static final BlockItemId POPULUS_CUTTING_BOARD = IcariaBlockItemIds.create("populus_cutting_board");

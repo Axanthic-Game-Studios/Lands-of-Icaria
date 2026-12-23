@@ -532,6 +532,7 @@ public class IcariaGermanLanguageProvider extends LanguageProvider {
 		this.add(IcariaBlocks.CYPRESS_CRATE.get(), "Zypressenholzsteige");
 		this.add(IcariaBlocks.ANGLED_CYPRESS_CRATE.get(), "Angelehnte Zypressenholzsteige");
 		this.add(IcariaBlocks.CYPRESS_TROUGH.get(), "Zypressenholztrog");
+		this.add(IcariaBlocks.CYPRESS_BUCKET.get(), "Zypressenholzeimer");
 		this.add(IcariaBlocks.CYPRESS_STOOL.get(), "Zypressenholzhocker");
 		this.add(IcariaBlocks.CYPRESS_CHOPPING_BLOCK.get(), "Zypressenholz-Hackklotz");
 		this.add(IcariaBlocks.CYPRESS_CUTTING_BOARD.get(), "Zypressenholzschneidebrett");
@@ -600,6 +601,7 @@ public class IcariaGermanLanguageProvider extends LanguageProvider {
 		this.add(IcariaBlocks.DROUGHTROOT_CRATE.get(), "Dürrwurzelholzsteige");
 		this.add(IcariaBlocks.ANGLED_DROUGHTROOT_CRATE.get(), "Angelehnte Dürrwurzelholzsteige");
 		this.add(IcariaBlocks.DROUGHTROOT_TROUGH.get(), "Dürrwurzelholztrog");
+		this.add(IcariaBlocks.DROUGHTROOT_BUCKET.get(), "Dürrwurzelholzeimer");
 		this.add(IcariaBlocks.DROUGHTROOT_STOOL.get(), "Dürrwurzelholzhocker");
 		this.add(IcariaBlocks.DROUGHTROOT_CHOPPING_BLOCK.get(), "Dürrwurzelholz-Hackklotz");
 		this.add(IcariaBlocks.DROUGHTROOT_CUTTING_BOARD.get(), "Dürrwurzelholzschneidebrett");
@@ -668,6 +670,7 @@ public class IcariaGermanLanguageProvider extends LanguageProvider {
 		this.add(IcariaBlocks.FIR_CRATE.get(), "Tannenholzsteige");
 		this.add(IcariaBlocks.ANGLED_FIR_CRATE.get(), "Angelehnte Tannenholzsteige");
 		this.add(IcariaBlocks.FIR_TROUGH.get(), "Tannenholztrog");
+		this.add(IcariaBlocks.FIR_BUCKET.get(), "Tannenholzeimer");
 		this.add(IcariaBlocks.FIR_STOOL.get(), "Tannenholzhocker");
 		this.add(IcariaBlocks.FIR_CHOPPING_BLOCK.get(), "Tannenholz-Hackklotz");
 		this.add(IcariaBlocks.FIR_CUTTING_BOARD.get(), "Tannenholzschneidebrett");
@@ -736,6 +739,7 @@ public class IcariaGermanLanguageProvider extends LanguageProvider {
 		this.add(IcariaBlocks.LAUREL_CRATE.get(), "Lorbeerholzsteige");
 		this.add(IcariaBlocks.ANGLED_LAUREL_CRATE.get(), "Angelehnte Lorbeerholzsteige");
 		this.add(IcariaBlocks.LAUREL_TROUGH.get(), "Lorbeerholztrog");
+		this.add(IcariaBlocks.LAUREL_BUCKET.get(), "Lorbeerholzeimer");
 		this.add(IcariaBlocks.LAUREL_STOOL.get(), "Lorbeerholzhocker");
 		this.add(IcariaBlocks.LAUREL_CHOPPING_BLOCK.get(), "Lorbeerholz-Hackklotz");
 		this.add(IcariaBlocks.LAUREL_CUTTING_BOARD.get(), "Lorbeerholzschneidebrett");
@@ -804,6 +808,7 @@ public class IcariaGermanLanguageProvider extends LanguageProvider {
 		this.add(IcariaBlocks.OLIVE_CRATE.get(), "Olivenholzsteige");
 		this.add(IcariaBlocks.ANGLED_OLIVE_CRATE.get(), "Angelehnte Olivenholzsteige");
 		this.add(IcariaBlocks.OLIVE_TROUGH.get(), "Olivenholztrog");
+		this.add(IcariaBlocks.OLIVE_BUCKET.get(), "Olivenholzeimer");
 		this.add(IcariaBlocks.OLIVE_STOOL.get(), "Olivenholzhocker");
 		this.add(IcariaBlocks.OLIVE_CHOPPING_BLOCK.get(), "Olivenholz-Hackklotz");
 		this.add(IcariaBlocks.OLIVE_CUTTING_BOARD.get(), "Olivenholzschneidebrett");
@@ -872,6 +877,7 @@ public class IcariaGermanLanguageProvider extends LanguageProvider {
 		this.add(IcariaBlocks.PLANE_CRATE.get(), "Plantanenholzsteige");
 		this.add(IcariaBlocks.ANGLED_PLANE_CRATE.get(), "Angelehnte Plantanenholzsteige");
 		this.add(IcariaBlocks.PLANE_TROUGH.get(), "Plantanenholztrog");
+		this.add(IcariaBlocks.PLANE_BUCKET.get(), "Plantanenholzeimer");
 		this.add(IcariaBlocks.PLANE_STOOL.get(), "Plantanenholzhocker");
 		this.add(IcariaBlocks.PLANE_CHOPPING_BLOCK.get(), "Plantanenholz-Hackklotz");
 		this.add(IcariaBlocks.PLANE_CUTTING_BOARD.get(), "Plantanenholzschneidebrett");
@@ -940,6 +946,7 @@ public class IcariaGermanLanguageProvider extends LanguageProvider {
 		this.add(IcariaBlocks.POPULUS_CRATE.get(), "Pappelholzsteige");
 		this.add(IcariaBlocks.ANGLED_POPULUS_CRATE.get(), "Angelehnte Pappelholzsteige");
 		this.add(IcariaBlocks.POPULUS_TROUGH.get(), "Pappelholztrog");
+		this.add(IcariaBlocks.POPULUS_BUCKET.get(), "Pappelholzeimer");
 		this.add(IcariaBlocks.POPULUS_STOOL.get(), "Pappelholzhocker");
 		this.add(IcariaBlocks.POPULUS_CHOPPING_BLOCK.get(), "Pappelholz-Hackklotz");
 		this.add(IcariaBlocks.POPULUS_CUTTING_BOARD.get(), "Pappelholzschneidebrett");

@@ -337,6 +337,7 @@ public class IcariaClientEvents {
 
 	public static void blockEntityRenderers() {
 		BlockEntityRenderers.register(IcariaBlockEntityTypes.BATHTUB.get(), BathtubBlockRenderer::new);
+		BlockEntityRenderers.register(IcariaBlockEntityTypes.BUCKET.get(), BucketBlockRenderer::new);
 		BlockEntityRenderers.register(IcariaBlockEntityTypes.CHEST.get(), ChestBlockRenderer::new);
 		BlockEntityRenderers.register(IcariaBlockEntityTypes.CLUSTER.get(), ClusterBlockRenderer::new);
 		BlockEntityRenderers.register(IcariaBlockEntityTypes.FIREPLACE.get(), FireplaceBlockRenderer::new);

@@ -45,6 +45,7 @@ public class IcariaBlockModelProvider {
 		IcariaBlockModelProvider.bromelia(pBlockModelGenerators);
 		IcariaBlockModelProvider.brownGroundShrooms(pBlockModelGenerators);
 		IcariaBlockModelProvider.brushyVine(pBlockModelGenerators);
+		IcariaBlockModelProvider.bucket(pBlockModelGenerators);
 		IcariaBlockModelProvider.button(pBlockModelGenerators);
 		IcariaBlockModelProvider.cake(pBlockModelGenerators);
 		IcariaBlockModelProvider.calciteCluster(pBlockModelGenerators);
@@ -226,6 +227,7 @@ public class IcariaBlockModelProvider {
 		IcariaBlockModelProvider.brokenHolderModel(pBlockModelGenerators);
 		IcariaBlockModelProvider.bromeliaModel(pBlockModelGenerators);
 		IcariaBlockModelProvider.brownGroundShroomsModel(pBlockModelGenerators);
+		IcariaBlockModelProvider.bucketModel(pBlockModelGenerators);
 		IcariaBlockModelProvider.cakeModel(pBlockModelGenerators);
 		IcariaBlockModelProvider.calciteClusterModel(pBlockModelGenerators);
 		IcariaBlockModelProvider.calciteDustJarModel(pBlockModelGenerators);
@@ -641,6 +643,16 @@ public class IcariaBlockModelProvider {
 
 	public static void brushyVine(BlockModelGenerators pBlockModelGenerators) {
 		IcariaBlockModelProvider.brushyVine(IcariaBlocks.BRUSHY_VINE.get(), pBlockModelGenerators);
+	}
+
+	public static void bucket(BlockModelGenerators pBlockModelGenerators) {
+		IcariaBlockModelProvider.bucket(IcariaBlocks.CYPRESS_BUCKET.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.bucket(IcariaBlocks.DROUGHTROOT_BUCKET.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.bucket(IcariaBlocks.FIR_BUCKET.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.bucket(IcariaBlocks.LAUREL_BUCKET.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.bucket(IcariaBlocks.OLIVE_BUCKET.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.bucket(IcariaBlocks.PLANE_BUCKET.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.bucket(IcariaBlocks.POPULUS_BUCKET.get(), pBlockModelGenerators);
 	}
 
 	public static void button(BlockModelGenerators pBlockModelGenerators) {
@@ -2234,6 +2246,15 @@ public class IcariaBlockModelProvider {
 				.putForced(IcariaTextureSlots.OVERLAY, new Material(IcariaModelProvider.blockFile(pBlock, "overlay")))
 				.putForced(IcariaTextureSlots.TEXTURE, new Material(IcariaModelProvider.blockFile("ripe", pBlock)))
 				.putForced(IcariaTextureSlots.PARTICLE, new Material(IcariaModelProvider.blockFile("ripe", pBlock))), pBlockModelGenerators.modelOutput);
+	}
+
+	public static void bucket(Block pBlock, BlockModelGenerators pBlockModelGenerators) {
+		ExtendedModelTemplateBuilder.builder().parent(IcariaModelProvider.blockFile(IcariaIds.ID, "template_bucket")).build()
+			.create(IcariaModelProvider.blockFile(pBlock), new TextureMapping()
+				.putForced(IcariaTextureSlots.PLANKS, new Material(IcariaModelProvider.blockFile(pBlock, "bucket", "planks")))
+				.putForced(IcariaTextureSlots.SMOOTH_LOG, new Material(IcariaModelProvider.blockFile("smooth", pBlock, "bucket", "log")))
+				.putForced(IcariaTextureSlots.SMOOTH_SIDEROS_BLOCK, new Material(IcariaModelProvider.blockFile(IcariaIds.ID, "smooth_sideros_block")))
+				.putForced(IcariaTextureSlots.PARTICLE, new Material(IcariaModelProvider.blockFile(pBlock, "bucket", "planks"))), pBlockModelGenerators.modelOutput);
 	}
 
 	public static void button(Block pBlock, BlockModelGenerators pBlockModelGenerators) {
@@ -6892,6 +6913,10 @@ public class IcariaBlockModelProvider {
 		BrownGroundShroomsModel.template0().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_brown_ground_shrooms_0"), new TextureMapping(), pBlockModelGenerators.modelOutput);
 		BrownGroundShroomsModel.template1().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_brown_ground_shrooms_1"), new TextureMapping(), pBlockModelGenerators.modelOutput);
 		BrownGroundShroomsModel.template2().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_brown_ground_shrooms_2"), new TextureMapping(), pBlockModelGenerators.modelOutput);
+	}
+
+	public static void bucketModel(BlockModelGenerators pBlockModelGenerators) {
+		BucketModel.template().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_bucket"), new TextureMapping(), pBlockModelGenerators.modelOutput);
 	}
 
 	public static void cakeModel(BlockModelGenerators pBlockModelGenerators) {
