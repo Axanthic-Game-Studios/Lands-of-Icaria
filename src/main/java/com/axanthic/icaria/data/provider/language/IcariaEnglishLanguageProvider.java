@@ -532,6 +532,7 @@ public class IcariaEnglishLanguageProvider extends LanguageProvider {
 		this.add(IcariaBlocks.CYPRESS_CRATE.get(), "Cypress Crate");
 		this.add(IcariaBlocks.ANGLED_CYPRESS_CRATE.get(), "Angled Cypress Crate");
 		this.add(IcariaBlocks.CYPRESS_TROUGH.get(), "Cypress Trough");
+		this.add(IcariaBlocks.CYPRESS_MUG.get(), "Cypress Mug");
 		this.add(IcariaBlocks.CYPRESS_BUCKET.get(), "Cypress Bucket");
 		this.add(IcariaBlocks.CYPRESS_STOOL.get(), "Cypress Stool");
 		this.add(IcariaBlocks.CYPRESS_CHOPPING_BLOCK.get(), "Cypress Chopping Block");
@@ -601,6 +602,7 @@ public class IcariaEnglishLanguageProvider extends LanguageProvider {
 		this.add(IcariaBlocks.DROUGHTROOT_CRATE.get(), "Droughtroot Crate");
 		this.add(IcariaBlocks.ANGLED_DROUGHTROOT_CRATE.get(), "Angled Droughtroot Crate");
 		this.add(IcariaBlocks.DROUGHTROOT_TROUGH.get(), "Droughtroot Trough");
+		this.add(IcariaBlocks.DROUGHTROOT_MUG.get(), "Droughtroot Mug");
 		this.add(IcariaBlocks.DROUGHTROOT_BUCKET.get(), "Droughtroot Bucket");
 		this.add(IcariaBlocks.DROUGHTROOT_STOOL.get(), "Droughtroot Stool");
 		this.add(IcariaBlocks.DROUGHTROOT_CHOPPING_BLOCK.get(), "Droughtroot Chopping Block");
@@ -670,6 +672,7 @@ public class IcariaEnglishLanguageProvider extends LanguageProvider {
 		this.add(IcariaBlocks.FIR_CRATE.get(), "Fir Crate");
 		this.add(IcariaBlocks.ANGLED_FIR_CRATE.get(), "Angled Fir Crate");
 		this.add(IcariaBlocks.FIR_TROUGH.get(), "Fir Trough");
+		this.add(IcariaBlocks.FIR_MUG.get(), "Fir Mug");
 		this.add(IcariaBlocks.FIR_BUCKET.get(), "Fir Bucket");
 		this.add(IcariaBlocks.FIR_STOOL.get(), "Fir Stool");
 		this.add(IcariaBlocks.FIR_CHOPPING_BLOCK.get(), "Fir Chopping Block");
@@ -739,6 +742,7 @@ public class IcariaEnglishLanguageProvider extends LanguageProvider {
 		this.add(IcariaBlocks.LAUREL_CRATE.get(), "Laurel Crate");
 		this.add(IcariaBlocks.ANGLED_LAUREL_CRATE.get(), "Angled Laurel Crate");
 		this.add(IcariaBlocks.LAUREL_TROUGH.get(), "Laurel Trough");
+		this.add(IcariaBlocks.LAUREL_MUG.get(), "Laurel Mug");
 		this.add(IcariaBlocks.LAUREL_BUCKET.get(), "Laurel Bucket");
 		this.add(IcariaBlocks.LAUREL_STOOL.get(), "Laurel Stool");
 		this.add(IcariaBlocks.LAUREL_CHOPPING_BLOCK.get(), "Laurel Chopping Block");
@@ -808,6 +812,7 @@ public class IcariaEnglishLanguageProvider extends LanguageProvider {
 		this.add(IcariaBlocks.OLIVE_CRATE.get(), "Olive Crate");
 		this.add(IcariaBlocks.ANGLED_OLIVE_CRATE.get(), "Angled Olive Crate");
 		this.add(IcariaBlocks.OLIVE_TROUGH.get(), "Olive Trough");
+		this.add(IcariaBlocks.OLIVE_MUG.get(), "Olive Mug");
 		this.add(IcariaBlocks.OLIVE_BUCKET.get(), "Olive Bucket");
 		this.add(IcariaBlocks.OLIVE_STOOL.get(), "Olive Stool");
 		this.add(IcariaBlocks.OLIVE_CHOPPING_BLOCK.get(), "Olive Chopping Block");
@@ -877,6 +882,7 @@ public class IcariaEnglishLanguageProvider extends LanguageProvider {
 		this.add(IcariaBlocks.PLANE_CRATE.get(), "Plane Crate");
 		this.add(IcariaBlocks.ANGLED_PLANE_CRATE.get(), "Angled Plane Crate");
 		this.add(IcariaBlocks.PLANE_TROUGH.get(), "Plane Trough");
+		this.add(IcariaBlocks.PLANE_MUG.get(), "Plane Mug");
 		this.add(IcariaBlocks.PLANE_BUCKET.get(), "Plane Bucket");
 		this.add(IcariaBlocks.PLANE_STOOL.get(), "Plane Stool");
 		this.add(IcariaBlocks.PLANE_CHOPPING_BLOCK.get(), "Plane Chopping Block");
@@ -946,6 +952,7 @@ public class IcariaEnglishLanguageProvider extends LanguageProvider {
 		this.add(IcariaBlocks.POPULUS_CRATE.get(), "Populus Crate");
 		this.add(IcariaBlocks.ANGLED_POPULUS_CRATE.get(), "Angled Populus Crate");
 		this.add(IcariaBlocks.POPULUS_TROUGH.get(), "Populus Trough");
+		this.add(IcariaBlocks.POPULUS_MUG.get(), "Populus Mug");
 		this.add(IcariaBlocks.POPULUS_BUCKET.get(), "Populus Bucket");
 		this.add(IcariaBlocks.POPULUS_STOOL.get(), "Populus Stool");
 		this.add(IcariaBlocks.POPULUS_CHOPPING_BLOCK.get(), "Populus Chopping Block");

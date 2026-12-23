@@ -714,6 +714,7 @@ public class IcariaBlockLootSubProvider extends BlockLootSubProvider {
 		this.dropThis(IcariaBlocks.CYPRESS_FENCE.get());
 		this.dropThis(IcariaBlocks.CYPRESS_FENCE_GATE.get());
 		this.dropThis(IcariaBlocks.CYPRESS_TROUGH.get());
+		this.dropThis(IcariaBlocks.CYPRESS_MUG.get());
 		this.dropThis(IcariaBlocks.CYPRESS_BUCKET.get());
 		this.dropThis(IcariaBlocks.CYPRESS_CHOPPING_BLOCK.get());
 		this.dropThis(IcariaBlocks.CYPRESS_CUTTING_BOARD.get());
@@ -760,6 +761,7 @@ public class IcariaBlockLootSubProvider extends BlockLootSubProvider {
 		this.dropThis(IcariaBlocks.DROUGHTROOT_FENCE.get());
 		this.dropThis(IcariaBlocks.DROUGHTROOT_FENCE_GATE.get());
 		this.dropThis(IcariaBlocks.DROUGHTROOT_TROUGH.get());
+		this.dropThis(IcariaBlocks.DROUGHTROOT_MUG.get());
 		this.dropThis(IcariaBlocks.DROUGHTROOT_BUCKET.get());
 		this.dropThis(IcariaBlocks.DROUGHTROOT_CHOPPING_BLOCK.get());
 		this.dropThis(IcariaBlocks.DROUGHTROOT_CUTTING_BOARD.get());
@@ -806,6 +808,7 @@ public class IcariaBlockLootSubProvider extends BlockLootSubProvider {
 		this.dropThis(IcariaBlocks.FIR_FENCE.get());
 		this.dropThis(IcariaBlocks.FIR_FENCE_GATE.get());
 		this.dropThis(IcariaBlocks.FIR_TROUGH.get());
+		this.dropThis(IcariaBlocks.FIR_MUG.get());
 		this.dropThis(IcariaBlocks.FIR_BUCKET.get());
 		this.dropThis(IcariaBlocks.FIR_CHOPPING_BLOCK.get());
 		this.dropThis(IcariaBlocks.FIR_CUTTING_BOARD.get());
@@ -852,6 +855,7 @@ public class IcariaBlockLootSubProvider extends BlockLootSubProvider {
 		this.dropThis(IcariaBlocks.LAUREL_FENCE.get());
 		this.dropThis(IcariaBlocks.LAUREL_FENCE_GATE.get());
 		this.dropThis(IcariaBlocks.LAUREL_TROUGH.get());
+		this.dropThis(IcariaBlocks.LAUREL_MUG.get());
 		this.dropThis(IcariaBlocks.LAUREL_BUCKET.get());
 		this.dropThis(IcariaBlocks.LAUREL_CHOPPING_BLOCK.get());
 		this.dropThis(IcariaBlocks.LAUREL_CUTTING_BOARD.get());
@@ -898,6 +902,7 @@ public class IcariaBlockLootSubProvider extends BlockLootSubProvider {
 		this.dropThis(IcariaBlocks.OLIVE_FENCE.get());
 		this.dropThis(IcariaBlocks.OLIVE_FENCE_GATE.get());
 		this.dropThis(IcariaBlocks.OLIVE_TROUGH.get());
+		this.dropThis(IcariaBlocks.OLIVE_MUG.get());
 		this.dropThis(IcariaBlocks.OLIVE_BUCKET.get());
 		this.dropThis(IcariaBlocks.OLIVE_CHOPPING_BLOCK.get());
 		this.dropThis(IcariaBlocks.OLIVE_CUTTING_BOARD.get());
@@ -944,6 +949,7 @@ public class IcariaBlockLootSubProvider extends BlockLootSubProvider {
 		this.dropThis(IcariaBlocks.PLANE_FENCE.get());
 		this.dropThis(IcariaBlocks.PLANE_FENCE_GATE.get());
 		this.dropThis(IcariaBlocks.PLANE_TROUGH.get());
+		this.dropThis(IcariaBlocks.PLANE_MUG.get());
 		this.dropThis(IcariaBlocks.PLANE_BUCKET.get());
 		this.dropThis(IcariaBlocks.PLANE_CHOPPING_BLOCK.get());
 		this.dropThis(IcariaBlocks.PLANE_CUTTING_BOARD.get());
@@ -990,6 +996,7 @@ public class IcariaBlockLootSubProvider extends BlockLootSubProvider {
 		this.dropThis(IcariaBlocks.POPULUS_FENCE.get());
 		this.dropThis(IcariaBlocks.POPULUS_FENCE_GATE.get());
 		this.dropThis(IcariaBlocks.POPULUS_TROUGH.get());
+		this.dropThis(IcariaBlocks.POPULUS_MUG.get());
 		this.dropThis(IcariaBlocks.POPULUS_BUCKET.get());
 		this.dropThis(IcariaBlocks.POPULUS_CHOPPING_BLOCK.get());
 		this.dropThis(IcariaBlocks.POPULUS_CUTTING_BOARD.get());

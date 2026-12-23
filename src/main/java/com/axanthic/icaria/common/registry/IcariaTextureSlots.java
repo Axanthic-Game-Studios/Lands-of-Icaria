@@ -75,6 +75,7 @@ public class IcariaTextureSlots {
 	public static final TextureSlot HERB_HOLDER_OVERLAY = TextureSlot.create("herb_holder_overlay");
 	public static final TextureSlot KETTLE = TextureSlot.create("kettle");
 	public static final TextureSlot KILN = TextureSlot.create("kiln");
+	public static final TextureSlot LADDER = TextureSlot.create("ladder");
 	public static final TextureSlot LAUREL_LOG = TextureSlot.create("laurel_log");
 	public static final TextureSlot LAUREL_LADDER = TextureSlot.create("laurel_ladder");
 	public static final TextureSlot LAUREL_PLANKS = TextureSlot.create("laurel_planks");

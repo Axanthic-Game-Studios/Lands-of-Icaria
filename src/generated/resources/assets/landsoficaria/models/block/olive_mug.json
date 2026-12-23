@@ -1,0 +1,9 @@
+{
+  "parent": "landsoficaria:block/template_mug",
+  "textures": {
+    "ladder": "landsoficaria:block/olive_ladder",
+    "particle": "landsoficaria:block/stripped_olive_log",
+    "stripped_log": "landsoficaria:block/stripped_olive_log",
+    "stripped_log_top": "landsoficaria:block/stripped_olive_log"
+  }
+}

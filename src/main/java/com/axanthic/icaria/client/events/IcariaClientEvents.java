@@ -347,6 +347,7 @@ public class IcariaClientEvents {
 		BlockEntityRenderers.register(IcariaBlockEntityTypes.HUTCH.get(), HutchBlockRenderer::new);
 		BlockEntityRenderers.register(IcariaBlockEntityTypes.KETTLE.get(), KettleBlockRenderer::new);
 		BlockEntityRenderers.register(IcariaBlockEntityTypes.KILN.get(), KilnBlockRenderer::new);
+		BlockEntityRenderers.register(IcariaBlockEntityTypes.MUG.get(), MugBlockRenderer::new);
 		BlockEntityRenderers.register(IcariaBlockEntityTypes.POT.get(), PotBlockRenderer::new);
 		BlockEntityRenderers.register(IcariaBlockEntityTypes.SIGN.get(), SignBlockRenderer::new);
 		BlockEntityRenderers.register(IcariaBlockEntityTypes.TRAPPED_CHEST.get(), ChestBlockRenderer::new);

@@ -690,6 +690,7 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.CYPRESS_FIREWOOD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.ANGLED_CYPRESS_CRATE.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.CYPRESS_TROUGH.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.horizontal1(IcariaBlocks.CYPRESS_MUG.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.CYPRESS_BUCKET.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.CYPRESS_CUTTING_BOARD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.CYPRESS_HERB_HOLDER.get(), pBlockModelGenerators);
@@ -710,6 +711,7 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.DROUGHTROOT_FIREWOOD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.ANGLED_DROUGHTROOT_CRATE.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.DROUGHTROOT_TROUGH.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.horizontal1(IcariaBlocks.DROUGHTROOT_MUG.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.DROUGHTROOT_BUCKET.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.DROUGHTROOT_CUTTING_BOARD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.DROUGHTROOT_HERB_HOLDER.get(), pBlockModelGenerators);
@@ -730,6 +732,7 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.FIR_FIREWOOD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.ANGLED_FIR_CRATE.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.FIR_TROUGH.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.horizontal1(IcariaBlocks.FIR_MUG.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.FIR_BUCKET.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.FIR_CUTTING_BOARD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.FIR_HERB_HOLDER.get(), pBlockModelGenerators);
@@ -750,6 +753,7 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.LAUREL_FIREWOOD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.ANGLED_LAUREL_CRATE.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.LAUREL_TROUGH.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.horizontal1(IcariaBlocks.LAUREL_MUG.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.LAUREL_BUCKET.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.LAUREL_CUTTING_BOARD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.LAUREL_HERB_HOLDER.get(), pBlockModelGenerators);
@@ -770,6 +774,7 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.OLIVE_FIREWOOD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.ANGLED_OLIVE_CRATE.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.OLIVE_TROUGH.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.horizontal1(IcariaBlocks.OLIVE_MUG.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.OLIVE_BUCKET.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.OLIVE_CUTTING_BOARD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.OLIVE_HERB_HOLDER.get(), pBlockModelGenerators);
@@ -790,6 +795,7 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.PLANE_FIREWOOD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.ANGLED_PLANE_CRATE.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.PLANE_TROUGH.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.horizontal1(IcariaBlocks.PLANE_MUG.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.PLANE_BUCKET.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.PLANE_CUTTING_BOARD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.PLANE_HERB_HOLDER.get(), pBlockModelGenerators);
@@ -810,6 +816,7 @@ public class IcariaBlockStateProvider {
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.POPULUS_FIREWOOD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.ANGLED_POPULUS_CRATE.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.POPULUS_TROUGH.get(), pBlockModelGenerators);
+		IcariaBlockStateProvider.horizontal1(IcariaBlocks.POPULUS_MUG.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.POPULUS_BUCKET.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.POPULUS_CUTTING_BOARD.get(), pBlockModelGenerators);
 		IcariaBlockStateProvider.horizontal1(IcariaBlocks.POPULUS_HERB_HOLDER.get(), pBlockModelGenerators);

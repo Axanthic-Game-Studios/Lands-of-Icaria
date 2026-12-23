@@ -543,6 +543,7 @@ public class IcariaBlocks {
 	public static final DeferredHolder<Block, Block> CYPRESS_CRATE = IcariaBlocks.register(IcariaBlockItemIds.CYPRESS_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), CrateBlock::new);
 	public static final DeferredHolder<Block, Block> ANGLED_CYPRESS_CRATE = IcariaBlocks.register(IcariaBlockItemIds.ANGLED_CYPRESS_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), AngledCrateBlock::new);
 	public static final DeferredHolder<Block, Block> CYPRESS_TROUGH = IcariaBlocks.register(IcariaBlockItemIds.CYPRESS_TROUGH, IcariaBlocks.propertiesTrough(MapColor.NONE, SoundType.WOOD), TroughBlock::new);
+	public static final DeferredHolder<Block, Block> CYPRESS_MUG = IcariaBlocks.register(IcariaBlockItemIds.CYPRESS_MUG, IcariaBlocks.propertiesMug(MapColor.NONE, SoundType.WOOD), MugBlock::new);
 	public static final DeferredHolder<Block, Block> CYPRESS_BUCKET = IcariaBlocks.register(IcariaBlockItemIds.CYPRESS_BUCKET, IcariaBlocks.propertiesBucket(MapColor.NONE, SoundType.WOOD), BucketBlock::new);
 	public static final DeferredHolder<Block, Block> CYPRESS_STOOL = IcariaBlocks.register(IcariaBlockItemIds.CYPRESS_STOOL, IcariaBlocks.propertiesStool(MapColor.COLOR_BROWN, SoundType.WOOD), StoolBlock::new);
 	public static final DeferredHolder<Block, Block> CYPRESS_CHOPPING_BLOCK = IcariaBlocks.register(IcariaBlockItemIds.CYPRESS_CHOPPING_BLOCK, IcariaBlocks.propertiesWood(MapColor.COLOR_BROWN, SoundType.WOOD), ChoppingBlock::new);
@@ -614,6 +615,7 @@ public class IcariaBlocks {
 	public static final DeferredHolder<Block, Block> DROUGHTROOT_CRATE = IcariaBlocks.register(IcariaBlockItemIds.DROUGHTROOT_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), CrateBlock::new);
 	public static final DeferredHolder<Block, Block> ANGLED_DROUGHTROOT_CRATE = IcariaBlocks.register(IcariaBlockItemIds.ANGLED_DROUGHTROOT_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), AngledCrateBlock::new);
 	public static final DeferredHolder<Block, Block> DROUGHTROOT_TROUGH = IcariaBlocks.register(IcariaBlockItemIds.DROUGHTROOT_TROUGH, IcariaBlocks.propertiesTrough(MapColor.NONE, SoundType.WOOD), TroughBlock::new);
+	public static final DeferredHolder<Block, Block> DROUGHTROOT_MUG = IcariaBlocks.register(IcariaBlockItemIds.DROUGHTROOT_MUG, IcariaBlocks.propertiesMug(MapColor.NONE, SoundType.WOOD), MugBlock::new);
 	public static final DeferredHolder<Block, Block> DROUGHTROOT_BUCKET = IcariaBlocks.register(IcariaBlockItemIds.DROUGHTROOT_BUCKET, IcariaBlocks.propertiesBucket(MapColor.NONE, SoundType.WOOD), BucketBlock::new);
 	public static final DeferredHolder<Block, Block> DROUGHTROOT_STOOL = IcariaBlocks.register(IcariaBlockItemIds.DROUGHTROOT_STOOL, IcariaBlocks.propertiesStool(MapColor.COLOR_GRAY, SoundType.WOOD), StoolBlock::new);
 	public static final DeferredHolder<Block, Block> DROUGHTROOT_CHOPPING_BLOCK = IcariaBlocks.register(IcariaBlockItemIds.DROUGHTROOT_CHOPPING_BLOCK, IcariaBlocks.propertiesWood(MapColor.COLOR_BROWN, SoundType.WOOD), ChoppingBlock::new);
@@ -685,6 +687,7 @@ public class IcariaBlocks {
 	public static final DeferredHolder<Block, Block> FIR_CRATE = IcariaBlocks.register(IcariaBlockItemIds.FIR_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), CrateBlock::new);
 	public static final DeferredHolder<Block, Block> ANGLED_FIR_CRATE = IcariaBlocks.register(IcariaBlockItemIds.ANGLED_FIR_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), AngledCrateBlock::new);
 	public static final DeferredHolder<Block, Block> FIR_TROUGH = IcariaBlocks.register(IcariaBlockItemIds.FIR_TROUGH, IcariaBlocks.propertiesTrough(MapColor.NONE, SoundType.WOOD), TroughBlock::new);
+	public static final DeferredHolder<Block, Block> FIR_MUG = IcariaBlocks.register(IcariaBlockItemIds.FIR_MUG, IcariaBlocks.propertiesMug(MapColor.NONE, SoundType.WOOD), MugBlock::new);
 	public static final DeferredHolder<Block, Block> FIR_BUCKET = IcariaBlocks.register(IcariaBlockItemIds.FIR_BUCKET, IcariaBlocks.propertiesBucket(MapColor.NONE, SoundType.WOOD), BucketBlock::new);
 	public static final DeferredHolder<Block, Block> FIR_STOOL = IcariaBlocks.register(IcariaBlockItemIds.FIR_STOOL, IcariaBlocks.propertiesStool(MapColor.COLOR_ORANGE, SoundType.WOOD), StoolBlock::new);
 	public static final DeferredHolder<Block, Block> FIR_CHOPPING_BLOCK = IcariaBlocks.register(IcariaBlockItemIds.FIR_CHOPPING_BLOCK, IcariaBlocks.propertiesWood(MapColor.COLOR_BROWN, SoundType.WOOD), ChoppingBlock::new);
@@ -756,6 +759,7 @@ public class IcariaBlocks {
 	public static final DeferredHolder<Block, Block> LAUREL_CRATE = IcariaBlocks.register(IcariaBlockItemIds.LAUREL_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), CrateBlock::new);
 	public static final DeferredHolder<Block, Block> ANGLED_LAUREL_CRATE = IcariaBlocks.register(IcariaBlockItemIds.ANGLED_LAUREL_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), AngledCrateBlock::new);
 	public static final DeferredHolder<Block, Block> LAUREL_TROUGH = IcariaBlocks.register(IcariaBlockItemIds.LAUREL_TROUGH, IcariaBlocks.propertiesTrough(MapColor.NONE, SoundType.WOOD), TroughBlock::new);
+	public static final DeferredHolder<Block, Block> LAUREL_MUG = IcariaBlocks.register(IcariaBlockItemIds.LAUREL_MUG, IcariaBlocks.propertiesMug(MapColor.NONE, SoundType.WOOD), MugBlock::new);
 	public static final DeferredHolder<Block, Block> LAUREL_BUCKET = IcariaBlocks.register(IcariaBlockItemIds.LAUREL_BUCKET, IcariaBlocks.propertiesBucket(MapColor.NONE, SoundType.WOOD), BucketBlock::new);
 	public static final DeferredHolder<Block, Block> LAUREL_STOOL = IcariaBlocks.register(IcariaBlockItemIds.LAUREL_STOOL, IcariaBlocks.propertiesStool(MapColor.COLOR_BROWN, SoundType.WOOD), StoolBlock::new);
 	public static final DeferredHolder<Block, Block> LAUREL_CHOPPING_BLOCK = IcariaBlocks.register(IcariaBlockItemIds.LAUREL_CHOPPING_BLOCK, IcariaBlocks.propertiesWood(MapColor.COLOR_BROWN, SoundType.WOOD), ChoppingBlock::new);
@@ -827,6 +831,7 @@ public class IcariaBlocks {
 	public static final DeferredHolder<Block, Block> OLIVE_CRATE = IcariaBlocks.register(IcariaBlockItemIds.OLIVE_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), CrateBlock::new);
 	public static final DeferredHolder<Block, Block> ANGLED_OLIVE_CRATE = IcariaBlocks.register(IcariaBlockItemIds.ANGLED_OLIVE_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), AngledCrateBlock::new);
 	public static final DeferredHolder<Block, Block> OLIVE_TROUGH = IcariaBlocks.register(IcariaBlockItemIds.OLIVE_TROUGH, IcariaBlocks.propertiesTrough(MapColor.NONE, SoundType.WOOD), TroughBlock::new);
+	public static final DeferredHolder<Block, Block> OLIVE_MUG = IcariaBlocks.register(IcariaBlockItemIds.OLIVE_MUG, IcariaBlocks.propertiesMug(MapColor.NONE, SoundType.WOOD), MugBlock::new);
 	public static final DeferredHolder<Block, Block> OLIVE_BUCKET = IcariaBlocks.register(IcariaBlockItemIds.OLIVE_BUCKET, IcariaBlocks.propertiesBucket(MapColor.NONE, SoundType.WOOD), BucketBlock::new);
 	public static final DeferredHolder<Block, Block> OLIVE_STOOL = IcariaBlocks.register(IcariaBlockItemIds.OLIVE_STOOL, IcariaBlocks.propertiesStool(MapColor.COLOR_ORANGE, SoundType.WOOD), StoolBlock::new);
 	public static final DeferredHolder<Block, Block> OLIVE_CHOPPING_BLOCK = IcariaBlocks.register(IcariaBlockItemIds.OLIVE_CHOPPING_BLOCK, IcariaBlocks.propertiesWood(MapColor.COLOR_BROWN, SoundType.WOOD), ChoppingBlock::new);
@@ -898,6 +903,7 @@ public class IcariaBlocks {
 	public static final DeferredHolder<Block, Block> PLANE_CRATE = IcariaBlocks.register(IcariaBlockItemIds.PLANE_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), CrateBlock::new);
 	public static final DeferredHolder<Block, Block> ANGLED_PLANE_CRATE = IcariaBlocks.register(IcariaBlockItemIds.ANGLED_PLANE_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), AngledCrateBlock::new);
 	public static final DeferredHolder<Block, Block> PLANE_TROUGH = IcariaBlocks.register(IcariaBlockItemIds.PLANE_TROUGH, IcariaBlocks.propertiesTrough(MapColor.NONE, SoundType.WOOD), TroughBlock::new);
+	public static final DeferredHolder<Block, Block> PLANE_MUG = IcariaBlocks.register(IcariaBlockItemIds.PLANE_MUG, IcariaBlocks.propertiesMug(MapColor.NONE, SoundType.WOOD), MugBlock::new);
 	public static final DeferredHolder<Block, Block> PLANE_BUCKET = IcariaBlocks.register(IcariaBlockItemIds.PLANE_BUCKET, IcariaBlocks.propertiesBucket(MapColor.NONE, SoundType.WOOD), BucketBlock::new);
 	public static final DeferredHolder<Block, Block> PLANE_STOOL = IcariaBlocks.register(IcariaBlockItemIds.PLANE_STOOL, IcariaBlocks.propertiesStool(MapColor.COLOR_BROWN, SoundType.WOOD), StoolBlock::new);
 	public static final DeferredHolder<Block, Block> PLANE_CHOPPING_BLOCK = IcariaBlocks.register(IcariaBlockItemIds.PLANE_CHOPPING_BLOCK, IcariaBlocks.propertiesWood(MapColor.COLOR_BROWN, SoundType.WOOD), ChoppingBlock::new);
@@ -969,6 +975,7 @@ public class IcariaBlocks {
 	public static final DeferredHolder<Block, Block> POPULUS_CRATE = IcariaBlocks.register(IcariaBlockItemIds.POPULUS_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), CrateBlock::new);
 	public static final DeferredHolder<Block, Block> ANGLED_POPULUS_CRATE = IcariaBlocks.register(IcariaBlockItemIds.ANGLED_POPULUS_CRATE, IcariaBlocks.propertiesCrate(MapColor.COLOR_BROWN, SoundType.WOOD), AngledCrateBlock::new);
 	public static final DeferredHolder<Block, Block> POPULUS_TROUGH = IcariaBlocks.register(IcariaBlockItemIds.POPULUS_TROUGH, IcariaBlocks.propertiesTrough(MapColor.NONE, SoundType.WOOD), TroughBlock::new);
+	public static final DeferredHolder<Block, Block> POPULUS_MUG = IcariaBlocks.register(IcariaBlockItemIds.POPULUS_MUG, IcariaBlocks.propertiesMug(MapColor.NONE, SoundType.WOOD), MugBlock::new);
 	public static final DeferredHolder<Block, Block> POPULUS_BUCKET = IcariaBlocks.register(IcariaBlockItemIds.POPULUS_BUCKET, IcariaBlocks.propertiesBucket(MapColor.NONE, SoundType.WOOD), BucketBlock::new);
 	public static final DeferredHolder<Block, Block> POPULUS_STOOL = IcariaBlocks.register(IcariaBlockItemIds.POPULUS_STOOL, IcariaBlocks.propertiesStool(MapColor.COLOR_GREEN, SoundType.WOOD), StoolBlock::new);
 	public static final DeferredHolder<Block, Block> POPULUS_CHOPPING_BLOCK = IcariaBlocks.register(IcariaBlockItemIds.POPULUS_CHOPPING_BLOCK, IcariaBlocks.propertiesWood(MapColor.COLOR_BROWN, SoundType.WOOD), ChoppingBlock::new);
@@ -1389,6 +1396,10 @@ public class IcariaBlocks {
 	}
 
 	public static BlockBehaviour.Properties propertiesTrough(MapColor pMapColor, SoundType pSoundType) {
+		return BlockBehaviour.Properties.of().instrument(NoteBlockInstrument.BASS).mapColor(pMapColor).pushReaction(PushReaction.POPPED).sound(pSoundType).destroyTime(2.0F).explosionResistance(3.0F).noOcclusion();
+	}
+
+	public static BlockBehaviour.Properties propertiesMug(MapColor pMapColor, SoundType pSoundType) {
 		return BlockBehaviour.Properties.of().instrument(NoteBlockInstrument.BASS).mapColor(pMapColor).pushReaction(PushReaction.POPPED).sound(pSoundType).destroyTime(2.0F).explosionResistance(3.0F).noOcclusion();
 	}
 

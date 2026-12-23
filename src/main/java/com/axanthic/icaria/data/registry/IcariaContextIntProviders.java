@@ -119,6 +119,7 @@ public class IcariaContextIntProviders {
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_CYPRESS_FENCE_GATE, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_CYPRESS_BATHTUB, 600);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_CYPRESS_TROUGH, 300);
+		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_CYPRESS_MUG, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_CYPRESS_STOOL, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_CYPRESS_HUTCH, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_CYPRESS_TABLE, 600);
@@ -154,6 +155,7 @@ public class IcariaContextIntProviders {
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_DROUGHTROOT_FENCE_GATE, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_DROUGHTROOT_BATHTUB, 600);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_DROUGHTROOT_TROUGH, 300);
+		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_DROUGHTROOT_MUG, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_DROUGHTROOT_STOOL, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_DROUGHTROOT_HUTCH, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_DROUGHTROOT_TABLE, 600);
@@ -189,6 +191,7 @@ public class IcariaContextIntProviders {
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_FIR_FENCE_GATE, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_FIR_BATHTUB, 600);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_FIR_TROUGH, 300);
+		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_FIR_MUG, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_FIR_STOOL, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_FIR_HUTCH, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_FIR_TABLE, 600);
@@ -224,6 +227,7 @@ public class IcariaContextIntProviders {
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_LAUREL_FENCE_GATE, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_LAUREL_BATHTUB, 600);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_LAUREL_TROUGH, 300);
+		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_LAUREL_MUG, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_LAUREL_STOOL, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_LAUREL_HUTCH, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_LAUREL_TABLE, 600);
@@ -259,6 +263,7 @@ public class IcariaContextIntProviders {
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_OLIVE_FENCE_GATE, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_OLIVE_BATHTUB, 600);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_OLIVE_TROUGH, 300);
+		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_OLIVE_MUG, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_OLIVE_STOOL, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_OLIVE_HUTCH, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_OLIVE_TABLE, 600);
@@ -294,6 +299,7 @@ public class IcariaContextIntProviders {
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_PLANE_FENCE_GATE, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_PLANE_BATHTUB, 600);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_PLANE_TROUGH, 300);
+		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_PLANE_MUG, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_PLANE_STOOL, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_PLANE_HUTCH, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_PLANE_TABLE, 600);
@@ -329,6 +335,7 @@ public class IcariaContextIntProviders {
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_POPULUS_FENCE_GATE, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_POPULUS_BATHTUB, 600);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_POPULUS_TROUGH, 300);
+		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_POPULUS_MUG, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_POPULUS_STOOL, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_POPULUS_HUTCH, 300);
 		IcariaContextIntProviders.cooking(pBootstrapContext, IcariaContextIntProviderIds.COOKING_POPULUS_TABLE, 600);

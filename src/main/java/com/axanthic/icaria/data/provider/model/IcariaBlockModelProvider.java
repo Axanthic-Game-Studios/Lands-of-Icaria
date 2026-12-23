@@ -121,6 +121,7 @@ public class IcariaBlockModelProvider {
 		IcariaBlockModelProvider.mortarCountertop(pBlockModelGenerators);
 		IcariaBlockModelProvider.moss(pBlockModelGenerators);
 		IcariaBlockModelProvider.mothAgaric(pBlockModelGenerators);
+		IcariaBlockModelProvider.mug(pBlockModelGenerators);
 		IcariaBlockModelProvider.namdrake(pBlockModelGenerators);
 		IcariaBlockModelProvider.natureJellyfishJellyJar(pBlockModelGenerators);
 		IcariaBlockModelProvider.oliveLeaves(pBlockModelGenerators);
@@ -292,6 +293,7 @@ public class IcariaBlockModelProvider {
 		IcariaBlockModelProvider.mondanosModel(pBlockModelGenerators);
 		IcariaBlockModelProvider.mortarCountertopModel(pBlockModelGenerators);
 		IcariaBlockModelProvider.mothAgaricModel(pBlockModelGenerators);
+		IcariaBlockModelProvider.mugModel(pBlockModelGenerators);
 		IcariaBlockModelProvider.namdrakeModel(pBlockModelGenerators);
 		IcariaBlockModelProvider.natureJellyfishJellyJarModel(pBlockModelGenerators);
 		IcariaBlockModelProvider.overlayTextureBlockModel(pBlockModelGenerators);
@@ -1139,6 +1141,16 @@ public class IcariaBlockModelProvider {
 
 	public static void mothAgaric(BlockModelGenerators pBlockModelGenerators) {
 		IcariaBlockModelProvider.mothAgaric(IcariaBlocks.MOTH_AGARIC.get(), pBlockModelGenerators);
+	}
+
+	public static void mug(BlockModelGenerators pBlockModelGenerators) {
+		IcariaBlockModelProvider.mug(IcariaBlocks.CYPRESS_MUG.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.mug(IcariaBlocks.DROUGHTROOT_MUG.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.mug(IcariaBlocks.FIR_MUG.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.mug(IcariaBlocks.LAUREL_MUG.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.mug(IcariaBlocks.OLIVE_MUG.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.mug(IcariaBlocks.PLANE_MUG.get(), pBlockModelGenerators);
+		IcariaBlockModelProvider.mug(IcariaBlocks.POPULUS_MUG.get(), pBlockModelGenerators);
 	}
 
 	public static void namdrake(BlockModelGenerators pBlockModelGenerators) {
@@ -5274,6 +5286,15 @@ public class IcariaBlockModelProvider {
 				.putForced(IcariaTextureSlots.PARTICLE, new Material(IcariaModelProvider.blockFile(pBlock))), pBlockModelGenerators.modelOutput);
 	}
 
+	public static void mug(Block pBlock, BlockModelGenerators pBlockModelGenerators) {
+		ExtendedModelTemplateBuilder.builder().parent(IcariaModelProvider.blockFile(IcariaIds.ID, "template_mug")).build()
+			.create(IcariaModelProvider.blockFile(pBlock), new TextureMapping()
+				.putForced(IcariaTextureSlots.LADDER, new Material(IcariaModelProvider.blockFile(pBlock, "mug", "ladder")))
+				.putForced(IcariaTextureSlots.STRIPPED_LOG, new Material(IcariaModelProvider.blockFile("stripped", pBlock, "mug", "log")))
+				.putForced(IcariaTextureSlots.STRIPPED_LOG_TOP, new Material(IcariaModelProvider.blockFile("stripped", pBlock, "mug", "log")))
+				.putForced(IcariaTextureSlots.PARTICLE, new Material(IcariaModelProvider.blockFile("stripped", pBlock, "mug", "log"))), pBlockModelGenerators.modelOutput);
+	}
+
 	public static void namdrake(Block pBlock, BlockModelGenerators pBlockModelGenerators) {
 		ExtendedModelTemplateBuilder.builder().parent(IcariaModelProvider.blockFile(IcariaIds.ID, "template_namdrake")).build()
 			.create(IcariaModelProvider.blockFile(pBlock), new TextureMapping()
@@ -7258,6 +7279,10 @@ public class IcariaBlockModelProvider {
 
 	public static void mothAgaricModel(BlockModelGenerators pBlockModelGenerators) {
 		MothAgaricModel.template().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_moth_agaric"), new TextureMapping(), pBlockModelGenerators.modelOutput);
+	}
+
+	public static void mugModel(BlockModelGenerators pBlockModelGenerators) {
+		MugModel.template().create(IcariaModelProvider.blockFile(IcariaIds.ID, "template_mug"), new TextureMapping(), pBlockModelGenerators.modelOutput);
 	}
 
 	public static void namdrakeModel(BlockModelGenerators pBlockModelGenerators) {

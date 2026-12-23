@@ -103,6 +103,7 @@ public class IcariaContextIntProviderIds {
 	public static final ResourceKey<ContextIntProvider> COOKING_CYPRESS_FENCE_GATE = IcariaContextIntProviderIds.create("cooking/cypress_fence_gate");
 	public static final ResourceKey<ContextIntProvider> COOKING_CYPRESS_BATHTUB = IcariaContextIntProviderIds.create("cooking/cypress_bathtub");
 	public static final ResourceKey<ContextIntProvider> COOKING_CYPRESS_TROUGH = IcariaContextIntProviderIds.create("cooking/cypress_trough");
+	public static final ResourceKey<ContextIntProvider> COOKING_CYPRESS_MUG = IcariaContextIntProviderIds.create("cooking/cypress_mug");
 	public static final ResourceKey<ContextIntProvider> COOKING_CYPRESS_STOOL = IcariaContextIntProviderIds.create("cooking/cypress_stool");
 	public static final ResourceKey<ContextIntProvider> COOKING_CYPRESS_HUTCH = IcariaContextIntProviderIds.create("cooking/cypress_hutch");
 	public static final ResourceKey<ContextIntProvider> COOKING_CYPRESS_TABLE = IcariaContextIntProviderIds.create("cooking/cypress_table");
@@ -138,6 +139,7 @@ public class IcariaContextIntProviderIds {
 	public static final ResourceKey<ContextIntProvider> COOKING_DROUGHTROOT_FENCE_GATE = IcariaContextIntProviderIds.create("cooking/droughtroot_fence_gate");
 	public static final ResourceKey<ContextIntProvider> COOKING_DROUGHTROOT_BATHTUB = IcariaContextIntProviderIds.create("cooking/droughtroot_bathtub");
 	public static final ResourceKey<ContextIntProvider> COOKING_DROUGHTROOT_TROUGH = IcariaContextIntProviderIds.create("cooking/droughtroot_trough");
+	public static final ResourceKey<ContextIntProvider> COOKING_DROUGHTROOT_MUG = IcariaContextIntProviderIds.create("cooking/droughtroot_mug");
 	public static final ResourceKey<ContextIntProvider> COOKING_DROUGHTROOT_STOOL = IcariaContextIntProviderIds.create("cooking/droughtroot_stool");
 	public static final ResourceKey<ContextIntProvider> COOKING_DROUGHTROOT_HUTCH = IcariaContextIntProviderIds.create("cooking/droughtroot_hutch");
 	public static final ResourceKey<ContextIntProvider> COOKING_DROUGHTROOT_TABLE = IcariaContextIntProviderIds.create("cooking/droughtroot_table");
@@ -173,6 +175,7 @@ public class IcariaContextIntProviderIds {
 	public static final ResourceKey<ContextIntProvider> COOKING_FIR_FENCE_GATE = IcariaContextIntProviderIds.create("cooking/fir_fence_gate");
 	public static final ResourceKey<ContextIntProvider> COOKING_FIR_BATHTUB = IcariaContextIntProviderIds.create("cooking/fir_bathtub");
 	public static final ResourceKey<ContextIntProvider> COOKING_FIR_TROUGH = IcariaContextIntProviderIds.create("cooking/fir_trough");
+	public static final ResourceKey<ContextIntProvider> COOKING_FIR_MUG = IcariaContextIntProviderIds.create("cooking/fir_mug");
 	public static final ResourceKey<ContextIntProvider> COOKING_FIR_STOOL = IcariaContextIntProviderIds.create("cooking/fir_stool");
 	public static final ResourceKey<ContextIntProvider> COOKING_FIR_HUTCH = IcariaContextIntProviderIds.create("cooking/fir_hutch");
 	public static final ResourceKey<ContextIntProvider> COOKING_FIR_TABLE = IcariaContextIntProviderIds.create("cooking/fir_table");
@@ -208,6 +211,7 @@ public class IcariaContextIntProviderIds {
 	public static final ResourceKey<ContextIntProvider> COOKING_LAUREL_FENCE_GATE = IcariaContextIntProviderIds.create("cooking/laurel_fence_gate");
 	public static final ResourceKey<ContextIntProvider> COOKING_LAUREL_BATHTUB = IcariaContextIntProviderIds.create("cooking/laurel_bathtub");
 	public static final ResourceKey<ContextIntProvider> COOKING_LAUREL_TROUGH = IcariaContextIntProviderIds.create("cooking/laurel_trough");
+	public static final ResourceKey<ContextIntProvider> COOKING_LAUREL_MUG = IcariaContextIntProviderIds.create("cooking/laurel_mug");
 	public static final ResourceKey<ContextIntProvider> COOKING_LAUREL_STOOL = IcariaContextIntProviderIds.create("cooking/laurel_stool");
 	public static final ResourceKey<ContextIntProvider> COOKING_LAUREL_HUTCH = IcariaContextIntProviderIds.create("cooking/laurel_hutch");
 	public static final ResourceKey<ContextIntProvider> COOKING_LAUREL_TABLE = IcariaContextIntProviderIds.create("cooking/laurel_table");
@@ -243,6 +247,7 @@ public class IcariaContextIntProviderIds {
 	public static final ResourceKey<ContextIntProvider> COOKING_OLIVE_FENCE_GATE = IcariaContextIntProviderIds.create("cooking/olive_fence_gate");
 	public static final ResourceKey<ContextIntProvider> COOKING_OLIVE_BATHTUB = IcariaContextIntProviderIds.create("cooking/olive_bathtub");
 	public static final ResourceKey<ContextIntProvider> COOKING_OLIVE_TROUGH = IcariaContextIntProviderIds.create("cooking/olive_trough");
+	public static final ResourceKey<ContextIntProvider> COOKING_OLIVE_MUG = IcariaContextIntProviderIds.create("cooking/olive_mug");
 	public static final ResourceKey<ContextIntProvider> COOKING_OLIVE_STOOL = IcariaContextIntProviderIds.create("cooking/olive_stool");
 	public static final ResourceKey<ContextIntProvider> COOKING_OLIVE_HUTCH = IcariaContextIntProviderIds.create("cooking/olive_hutch");
 	public static final ResourceKey<ContextIntProvider> COOKING_OLIVE_TABLE = IcariaContextIntProviderIds.create("cooking/olive_table");
@@ -278,6 +283,7 @@ public class IcariaContextIntProviderIds {
 	public static final ResourceKey<ContextIntProvider> COOKING_PLANE_FENCE_GATE = IcariaContextIntProviderIds.create("cooking/plane_fence_gate");
 	public static final ResourceKey<ContextIntProvider> COOKING_PLANE_BATHTUB = IcariaContextIntProviderIds.create("cooking/plane_bathtub");
 	public static final ResourceKey<ContextIntProvider> COOKING_PLANE_TROUGH = IcariaContextIntProviderIds.create("cooking/plane_trough");
+	public static final ResourceKey<ContextIntProvider> COOKING_PLANE_MUG = IcariaContextIntProviderIds.create("cooking/plane_mug");
 	public static final ResourceKey<ContextIntProvider> COOKING_PLANE_STOOL = IcariaContextIntProviderIds.create("cooking/plane_stool");
 	public static final ResourceKey<ContextIntProvider> COOKING_PLANE_HUTCH = IcariaContextIntProviderIds.create("cooking/plane_hutch");
 	public static final ResourceKey<ContextIntProvider> COOKING_PLANE_TABLE = IcariaContextIntProviderIds.create("cooking/plane_table");
@@ -313,6 +319,7 @@ public class IcariaContextIntProviderIds {
 	public static final ResourceKey<ContextIntProvider> COOKING_POPULUS_FENCE_GATE = IcariaContextIntProviderIds.create("cooking/populus_fence_gate");
 	public static final ResourceKey<ContextIntProvider> COOKING_POPULUS_BATHTUB = IcariaContextIntProviderIds.create("cooking/populus_bathtub");
 	public static final ResourceKey<ContextIntProvider> COOKING_POPULUS_TROUGH = IcariaContextIntProviderIds.create("cooking/populus_trough");
+	public static final ResourceKey<ContextIntProvider> COOKING_POPULUS_MUG = IcariaContextIntProviderIds.create("cooking/populus_mug");
 	public static final ResourceKey<ContextIntProvider> COOKING_POPULUS_STOOL = IcariaContextIntProviderIds.create("cooking/populus_stool");
 	public static final ResourceKey<ContextIntProvider> COOKING_POPULUS_HUTCH = IcariaContextIntProviderIds.create("cooking/populus_hutch");
 	public static final ResourceKey<ContextIntProvider> COOKING_POPULUS_TABLE = IcariaContextIntProviderIds.create("cooking/populus_table");
